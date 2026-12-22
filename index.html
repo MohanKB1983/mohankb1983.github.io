@@ -1186,6 +1186,7 @@ a.bizInvite{display:block;border-left:3px solid var(--cyan);padding:11px 16px;ba
 @container (max-width:570px){.mfPair:not(.mfEnds),.mfStages{grid-template-columns:1fr;gap:18px}.mfOptions button{padding:9px 12px;flex:auto}.mfOptions{gap:7px}.mfMap{padding:15px}}
 @container (max-width:375px){.mfEnds{grid-template-columns:1fr;gap:9px}.mfFork{height:16px;width:1px;border:0;background:var(--cyan);margin:0 auto}.mfFork:before{display:none}.mfEnds small{margin-right:8px}.mfEnds b{display:inline}.mfEnds p{margin-top:5px}.mfOptions{display:grid;grid-template-columns:1fr 1fr}.mfOptions button{font-size:14px;padding:8px 3px}.mfOptions button:first-child{grid-column:1/-1}}
 
+.arrival .manager + .manager{margin-top:16px}
 </style></head>
 <body><a href="#content" class="skip">Skip to content</a>
 <header><div class="wrap top"><a href="#overview" class="brand"><i><b>M</b></i><span>Mohan Kumar Boregowda<small>Forward Deployed Enterprise Architect</small></span></a><nav id="mainChoice" aria-label="Portfolio"></nav><a class="textlink headerContact" href="https://www.linkedin.com/in/mohan1983/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></header>
@@ -2918,11 +2919,14 @@ const decisions=[
   takeaway:'Before a cutover, I would ask the receiving team to reconcile one workload and show how they would handle a discrepancy without the delivery partner.'}
 ]
 const storyLink=(j,t,c='textlink')=>go('stories/'+work[j].id,t,c)
-function managerQuote(){
- return '<figure class="manager"><div>'+over('LinkedIn recommendation · Excerpt')+'<blockquote>“Mohan designed a modern data architecture using Azure data lake and other tools to create Data as a Service.”</blockquote>'+
+function recommendationCard(name,role,quote){
+ return '<figure class="manager"><div>'+over('LinkedIn recommendation · Excerpt')+'<blockquote>“'+quote+'”</blockquote>'+
  '</div>'+
- '<figcaption><b>Medhanie Tekeste</b><span>Former Chief Information Officer</span><time datetime="2024-07-14">14 July 2024</time><a class="textlink" href="https://www.linkedin.com/in/mohan1983/details/recommendations/" target="_blank" rel="noopener noreferrer">View recommendations on LinkedIn (sign-in may be required) ↗</a></figcaption></figure>'
+ '<figcaption><b>'+name+'</b><span>'+role+'</span><a class="textlink" href="https://www.linkedin.com/in/mohan1983/details/recommendations/" target="_blank" rel="noopener noreferrer">View recommendations on LinkedIn (sign-in may be required) ↗</a></figcaption></figure>'
 }
+function managerQuote(){return recommendationCard('Medhanie Tekeste','Former Chief Information Officer','Mohan designed a modern data architecture using Azure data lake and other tools to create Data as a Service.')}
+function vpQuote(){return recommendationCard('Jolanta Pomiotlo','Vice President of Information Technology','He is AI forward and he thoughtfully designed a data architecture that unlocks emerging AI capabilities and positions us for the future.')}
+
 const partExamples=[
  ['No conversion confirmed','240 seals or 20 boxes?','Show both source quantities with their units. The assistant should ask for the pack size before comparing them.','Hold this record. A matching part number alone cannot validate the quantity.'],
  ['12 seals per box','240 seals in both systems','The report and assistant can explain that 20 boxes × 12 seals matches the original 240.','The quantity check passes. The migration team can review the record for loading and compare it again after the load.'],
@@ -4337,7 +4341,7 @@ return '<div class="wrap arrival"><div class="arrivalMain founder"><section clas
 sub('In manufacturing, I built one platform for migration, reporting and AI. In pharmaceuticals, I started the data platform as a team of one and hired the eight-person team.')+
 '<div class="proofline">'+join([['Days → hours','Pharma · Team result','Reporting turnaround','pharma'],['500+','Pharma · Wider program','People with analytics access','pharma'],['24 to 4 hours','Retail · Team result','Reporting system recovery','retail-recovery']].map(([v,n,k,r])=>go('experience/'+r,'<strong>'+v+'</strong><small>'+k+'</small><span>'+n+'</span>')))+'</div>'+
 '<div class="profileActions">'+go('stories/manufacturing','See the manufacturing decision →','primary')+go('ideas','Build or modernize with me →','textlink')+go('ideas/ai','Where would AI pay off? →','textlink')+contact().replace('class="primary"','class="textlink"')+'</div></section>'+valuePrompt()+
-'<section class="caseBridge"><div>'+over('Northstar · Fictional manufacturing case')+'<h2>63 late orders. Where would you start?</h2><p>Across 346 orders in 12 weeks, late shipments cost three plants $60,180. Follow one $780 delay and decide whether to change the schedule, fix a message or buy software.</p></div><a class="primary" href="enterprise.html">Try the decision →</a></section></div>'+managerQuote()+'</div>'
+'<section class="caseBridge"><div>'+over('Northstar · Fictional manufacturing case')+'<h2>63 late orders. Where would you start?</h2><p>Across 346 orders in 12 weeks, late shipments cost three plants $60,180. Follow one $780 delay and decide whether to change the schedule, fix a message or buy software.</p></div><a class="primary" href="enterprise.html">Try the decision →</a></section></div>'+managerQuote()+vpQuote()+'</div>'
 }
 function orderStory(){
  const late=!!u.timing

@@ -976,6 +976,76 @@ a.bizInvite{display:block;border-left:3px solid var(--cyan);padding:11px 16px;ba
 .loopLab .labWalk{margin-bottom:8px}
 @media(max-width:940px){.projectSet{grid-template-columns:1fr}.labProjects{margin:18px 0 24px}.projectSheet p{padding-bottom:10px}}
 @media(max-width:470px){#valueAnswer .answerLead{font-size:15px}.projectSheet h3{margin:6px 0}}
+
+#mainChoice{flex-wrap:wrap}
+#mainChoice a{white-space:nowrap}
+.gallery h1 em{display:inline}
+.flagship,.labDoor{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);align-items:center;gap:clamp(18px,3vw,46px);margin:24px 0 14px;background:linear-gradient(115deg,#142e40,#122538);padding:clamp(18px,3vw,38px);border:var(--rule);border-radius:15px}
+.flagship h2{max-width:28ch;font-size:clamp(25px,2.35vw,35px)}
+.flagship p+p{margin-top:10px}.flagship b{color:var(--ink)}
+.flagButtons{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin-top:22px}
+.flagButtons a,.labDoor a{display:inline-flex;align-items:center;min-height:44px}
+.miniReport{border:1px solid #396067;background:#0e2232;border-radius:13px;padding:clamp(16px,2.3vw,28px)}
+.miniReport>span,.projectPaths small{font-size:12px;text-transform:uppercase;color:var(--cyan);font-weight:650;letter-spacing:.08em}
+.miniReport>b{font-size:clamp(34px,3.15vw,48px);display:block;letter-spacing:-.045em;line-height:1.25;margin:10px 0 0}
+.miniReport p,.projectPaths p{font-size:15px;line-height:1.5}
+.miniBars{margin:24px 0}.miniBars>div{display:grid;grid-template-columns:86px 1fr 64px;gap:8px;align-items:center;margin:14px 0;font-size:14px}
+.miniBars i{display:block;border-radius:4px;height:8px;background:#294158}.miniBars i i{background:#7ecac0}
+.miniBars strong{text-align:right}.miniTotal{display:flex;gap:8px;justify-content:space-between;font-size:14px;flex-wrap:wrap;border-top:var(--rule);padding-top:15px}
+.projectPaths{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:36px}
+.projectPaths a{padding:16px 18px;border:var(--rule);border-radius:10px;background:#14273a}.projectPaths a:hover{border-color:var(--cyan)}
+.projectPaths h3{font-size:18px}.labDoor{grid-template-columns:1fr auto;margin:22px 0}.labDoor h2{margin:4px 0 8px}
+@media(max-width:1150px){header .top{flex-wrap:wrap}#mainChoice{gap:12px}.projectPaths{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.flagship,.labDoor{grid-template-columns:1fr}.labDoor a{justify-self:start}#mainChoice{width:100%;justify-content:space-between}}
+@media(max-width:620px){#mainChoice{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;align-items:stretch}#mainChoice a{display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 0;font-size:clamp(11px,3.2vw,14px);line-height:1.18;white-space:normal}.projectPaths{grid-template-columns:1fr}.projectPaths a{padding:13px}.gallery h1 em{display:block}.miniBars>div{grid-template-columns:78px 1fr 56px;font-size:13px}.miniTotal{font-size:12px}.flagship{padding:15px}.miniReport{padding:13px}}
+
+.reviewAsk,.storyResult{margin:12px 0 0;border-top:1px solid #365568;min-width:0}
+.reviewAsk summary,.storyResult summary{padding:12px 0;color:var(--cyan);font-weight:600;cursor:pointer;font-size:15px;line-height:1.45}
+.storyResult summary{color:#dae6ef}
+.reviewAsk[open] summary,.storyResult[open] summary{color:#fff}
+.reviewAsk>div{background:#0f2031;border-radius:10px;padding:16px}
+.reviewAsk a{display:block;color:#9cddd6;text-decoration:underline;text-underline-offset:4px;line-height:1.5;padding:9px 0;font-size:15px}
+.reviewAsk>div p,.storyResult p,.projectSheet .storyResult p{font-size:15px;padding:0;margin:9px 0;line-height:1.52}
+.gallery .projectSet{align-items:start}.gallery .projectSheet{width:100%}
+.gallery .projectSheet>p{padding:0;margin:2px 0 8px}
+.gallery .flagship .reviewAsk{margin-top:16px}
+.gallery .storyResult .limit{font-size:14px;color:#b2c7d9}
+.gallery .pilots{border-left:3px solid var(--cyan);padding:3px 0 3px 18px;margin:22px 0 24px}
+.gallery .pilots p{margin:5px 0;max-width:74ch;font-size:16px}
+.gallery details summary:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.decisionPath .dwStart,.decisionPath .dwNote,.dwInputs p{font-size:16px;color:#c3d1de;line-height:1.5;margin:8px 0 15px}
+.dwInputs,.dwVerdict,.decisionPath .wisdomRead{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.dwInputs{padding-top:12px}.dwInputs b,.dwCap b,.dwWork b{font-size:16px;color:#dfeaf3}
+.dwInputs .group{margin:8px 0}.dwInputs .chip{font-size:14px;min-height:42px}
+.dwVerdict{padding:14px 18px;background:#1a3d48;margin:16px 0;border-radius:10px;border-left:4px solid #80d6c1}
+.dwVerdict small,.dwVerdict strong{display:block}.dwVerdict small{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#99e3d2}
+.dwVerdict strong{font-size:clamp(17px,1.5vw,21px);margin-top:4px;color:#ecf3fa}
+.dwCap{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:22px 0 12px}.dwCap span{font-size:14px;color:#adc6d3}
+.dwGraph{display:grid;grid-template-columns:repeat(5,minmax(0,1.65fr) minmax(0,1fr)) minmax(0,1.65fr);align-items:center;gap:4px}
+.dwNode{border:1px solid #537388;background:#1b3147;color:#e4edf3;min-height:85px;font-size:14px;line-height:1.2;padding:9px 3px;border-radius:14px}
+.dwNode span{display:block;font-size:12px;color:#bcd2df;margin-top:7px}.dwNode.pending{border-color:#c69862}.dwNode.pending span{color:#f8cc95}
+.dwNode[aria-pressed=true],.dwNode:hover{background:#20454b;border-color:#91e3d0;box-shadow:inset 0 0 0 1px #79c7b7}
+.dwEdge{color:#abc6d5;display:grid;text-align:center;font-size:11px;line-height:1.15;gap:6px;align-content:end;padding-bottom:15px}
+.dwEdge i{height:1px;background:#73b1b4;position:relative}.dwEdge i:after{content:"";width:6px;height:6px;position:absolute;right:0;top:-3px;border:solid #73b1b4;border-width:1px 1px 0 0;transform:rotate(45deg)}
+.decisionPath .wisdomRead{grid-template-columns:1.35fr 1fr;align-items:start;margin:4px 0 14px}
+.decisionPath .wisdomRead h3{margin:8px 0}.decisionPath .wisdomRead p{font-size:16px;line-height:1.5;margin:8px 0}.dwWork{background:#1a3246;padding:16px;border-radius:10px}
+.decisionPath .wisdomRead .dwWork p{font-size:15px;color:#c5d7e5}.dwWork b{color:#91ddcc}.decisionPath .dwNote{font-size:14px;margin-bottom:0}
+@media(max-width:1120px){.dwGraph{grid-template-columns:1fr;gap:2px}.dwNode{display:flex;align-items:center;justify-content:space-between;min-height:40px;padding:9px 16px;border-radius:9px}.dwNode span{margin:0;font-size:14px}.dwEdge{display:flex;align-items:center;padding:0 0 0 22px;font-size:12px;gap:12px}.dwEdge i{order:-1;width:1px;height:16px}.dwEdge i:after{transform:rotate(135deg);right:-3px;top:8px}}
+@media(max-width:690px){.dwInputs,.dwVerdict,.decisionPath .wisdomRead{grid-template-columns:1fr;gap:12px}.dwInputs .group{gap:5px}.dwInputs .chip{font-size:13px;padding:8px 9px}.decisionPath .wisdomBtn{min-height:44px;display:flex;align-items:center;justify-content:center;gap:6px;padding:7px 3px}.decisionPath .wisdomBtn small{margin:0}.decisionPath .wisdomBtn:last-child{grid-column:span 2}.dwNode{padding-inline:10px}.dwNode span{font-size:12px}}
+.entryPoint .startProof{border-left:3px solid #80d6c1;padding:4px 0 4px 16px;margin-top:18px}
+.entryPoint h3{margin:18px 0 6px;font-size:21px}.entryPoint p{font-size:16px;line-height:1.5;color:#c8d9e6;max-width:74ch;margin:10px 0}
+
+.cvAppendix{width:100%;background:#142a3c;border:1px solid #395466;border-radius:14px;padding:0 20px;margin:26px 0;color:#dfebf2;min-width:0;text-align:left}
+.cvAppendix>summary{cursor:pointer;color:#9ee0d5;font-size:18px;font-weight:650;padding:18px 0;line-height:1.4}
+.cvAppendix>summary span{font-weight:400;color:#bed1df;font-size:14px;margin-left:12px}
+.cvAppendix .cvCols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.cvAppendix .cvUnit,.cvAppendix .cvBoundary{padding:18px 0;border-top:1px solid #375166;min-width:0}
+.cvAppendix .cvUnit small{font-weight:650;color:#8ddbcc;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.cvAppendix .cvUnit h3{margin:6px 0 10px;font-size:19px;line-height:1.25;color:#e2edf3}
+.cvAppendix p,.cvAppendix .cvUnit p{font-size:15px;line-height:1.55;color:#cad9e4;margin:5px 0 12px;max-width:79ch}
+.cvAppendix .cvUnit .cvKit{font-size:14px;color:#aebfcd;margin-bottom:0}.cvKit b{display:block;color:#d3e2eb}
+.cvAppendix a{color:#9ee0d5;font-size:15px;font-weight:600}
+@media(max-width:740px){.cvAppendix .cvCols{grid-template-columns:minmax(0,1fr)}.cvAppendix>summary span{display:block;margin:4px 0 0}.cvAppendix{padding:0 15px}}
 </style></head>
 <body><a href="#content" class="skip">Skip to content</a>
 <header><div class="wrap top"><a href="#overview" class="brand"><i><b>M</b></i><span>Mohan Kumar Boregowda<small>Forward Deployed Enterprise Architect</small></span></a><nav id="mainChoice" aria-label="Portfolio"></nav><a class="textlink headerContact" href="https://www.linkedin.com/in/mohan1983/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></header>
@@ -2300,7 +2370,7 @@ const titles=['Business value','Process & people','Applications','Data & lineage
 const why=['What does a missed cutoff cost?','Where does accountability change hands?','Which system can confirm it?','Can we trace the number back?','Which instruction applies?','How does the enterprise learn?','Where does AI earn its place?','Where does responsibility sit?','Who may do what?','What is known right now?','Who runs fulfillment after handover?','What else changes with it?']
 const ui=()=>({skStep:0,skFact:0,skTrial:0,enlarged:false,sectorChoice:0,period:0,industry:0,module:0,edgeDemo:0,arb:0,delivery:0,metric:0,party:0,onboard:0,timing:0,practice:0,mandate:2,work:0,story:0,terrain:0,labPart:0,labCase:0,labDone:false,extraLayers:0,retrofit:0,fdmode:0,studio:0,item:0,role:'CIO',lens:'Executive',site:-1,edge:-1,phase:0,option:1,sponsor:0,q:0,profile:1,persona:0,trial:0,impact:1,trace:1,env:0,focus:0,scope:0,review:false})
 let u=ui(),timer=0
-const pages={technical:'Technical delivery',ownership:'Strategy to handover',modernize:'Secure modernization',overview:'Introduction',about:'About',skills:'Skills',competencies:'Competencies',education:'Education',ideas:'Engage',assess:'Assessment',delivery:'Build & run',explore:'Explore more',lab:'Innovation Lab',graph:'Personal project',story:'Order decision',plan:'Architecture',record:'Experience',business:'Business case',fdea:'Working with engineers',experience:'Track record',stories:'Decision stories',lead:'Sponsor decision',case:'Simulation',decision:'Case options',atlas:'Executive decisions'}
+const pages={projects:'My Projects',technical:'Technical delivery',ownership:'Strategy to handover',modernize:'Secure modernization',overview:'Introduction',about:'About',skills:'Skills',competencies:'Competencies',education:'Education',ideas:'Engage',assess:'Assessment',delivery:'Build & run',explore:'Explore more',lab:'Innovation Lab',graph:'Personal project',story:'Order decision',plan:'Architecture',record:'Experience',business:'Business case',fdea:'Working with engineers',experience:'Track record',stories:'Decision stories',lead:'Sponsor decision',case:'Simulation',decision:'Case options',atlas:'Executive decisions'}
 const slug=()=>location.hash.slice(1).split('/')[0],page=()=>Object.hasOwn(pages,slug())?slug():'overview'
 const n2=n=>String(n).padStart(2,'0'),join=a=>a.join('')
 function btn(a,t,c='',on,disabled=false){return '<button type="button" data-a="'+a+'" class="'+c+'" '+(on===undefined?'':'aria-pressed="'+on+'" ')+(disabled?'disabled':'')+'>'+t+'</button>'}
@@ -2698,7 +2768,7 @@ const storyLink=(j,t,c='textlink')=>go('stories/'+work[j].id,t,c)
 function managerQuote(){
  return '<figure class="manager"><div>'+over('LinkedIn recommendation · Excerpt')+'<blockquote>“Mohan designed a modern data architecture using Azure data lake and other tools to create Data as a Service.”</blockquote>'+
  '</div>'+
- '<figcaption><b>Medhanie Tekeste</b><span>Former Chief Information Officer</span><time datetime="2024-07-14">14 July 2024</time><a class="textlink" href="https://www.linkedin.com/in/mohan1983/details/recommendations/" target="_blank" rel="noopener noreferrer">View LinkedIn recommendations ↗</a></figcaption></figure>'
+ '<figcaption><b>Medhanie Tekeste</b><span>Former Chief Information Officer</span><time datetime="2024-07-14">14 July 2024</time><a class="textlink" href="https://www.linkedin.com/in/mohan1983/details/recommendations/" target="_blank" rel="noopener noreferrer">View recommendations on LinkedIn (sign-in may be required) ↗</a></figcaption></figure>'
 }
 function stories(){
 if(location.hash==='#stories/enterprise')return enterpriseProof()
@@ -3475,20 +3545,23 @@ const labParts=[
  ['Agent loop','Ask → check → draft','What can the assistant do?','A Sales user asks about the order in the application. A registered skill checks the order, applicable rule and allocation. It can draft a response or explain a hold. Sales owns the commitment.','The workflow checks authority and evidence again before any action. A refusal or correction goes to the accountable owner. Approved outcomes return as events.','Inspect MCP and engines'],
  ['MCP & engines','Scoped tools','Who authorizes each operation?','An MCP client calls named tools exposed by a Model Context Protocol server. The tools request permitted facts from the graph, data services and business systems. The owning service checks the caller’s current rights.','The model receives only the allowed result. It cannot issue an unrestricted query or release goods. The order application records a human decision and emits the outcome.','Back to source records']
 ]
-function labProjects(){
- const demos=[
- ['document-evidence','Document evidence','Can we trust the order?','Change the quantity in an order note. The parser shows which line supplied each value and flags conflicting amounts before anyone enters the order.'],
- ['procedure-graph','Procedure graph','Which rule applies here?','Look up the same procedure at two plants. See which revision and page apply, then try conflicting approvals to see when Quality must step in.'],
- ['order-decision-agent','Order decision agent','Can Sales promise 100 units?','Put 40 units on hold or take the truck out of service. A rule-based assistant explains who needs to act and drafts a proposal only when the evidence agrees.']
- ]
- return '<section class="labProjects" aria-labelledby="demosTitle"><h2 id="demosTitle">Three projects you can try</h2>'+
- '<p class="labCaption">Each demo runs in your browser with fictional data. Open the source on GitHub to see the rules and tests.</p>'+
- '<div class="projectSet">'+join(demos.map(([slug,name,question,description],i)=>
- '<article class="projectSheet"><div class="projectStep">'+n2(i+1)+' &nbsp; / &nbsp; '+name+'</div><h3>'+question+'</h3><p>'+description+'</p>'+
- '<div class="projectLinks"><a class="demoLink" href="https://mohankb1983.github.io/'+slug+'/" target="_blank" rel="noopener noreferrer" aria-label="Live demo for '+name+' (opens in a new tab)">Live demo ↗</a>'+
- '<a href="https://github.com/MohanKB1983/'+slug+'" target="_blank" rel="noopener noreferrer" aria-label="Source code for '+name+' on GitHub (opens in a new tab)">Source code ↗</a></div></article>'
- ))+'</div></section>'
+const cvClosingPanel="<details class=\"cvAppendix\"><summary>Technical skills <span>Explore six areas of my work</span></summary>\n    <p>These examples come from my career. The Northstar simulation has its own, smaller technology stack.</p>\n    <div class=\"cvCols\"><div class=\"cvUnit\"><small>Enterprise architecture</small><h3>Which decisions need executive approval?</h3><p>I established an Architecture Review Board in manufacturing and introduced assessments and decision records. In retail I presented migration choices to the architecture board.</p><p class=\"cvKit\"><b>Selected skills and tools</b> Capability mapping, roadmaps, architecture reviews, TOGAF and ArchiMate</p></div><div class=\"cvUnit\"><small>Applications and integration</small><h3>How do we connect a plant to the business?</h3><p>In pharmaceuticals I designed data flows for continuous process validation and customer master data. I worked across SAP, laboratory, production and customer systems.</p><p class=\"cvKit\"><b>Selected skills and tools</b> SAP, LIMS, MES, Salesforce, REST APIs, Kafka and integration pipelines</p></div><div class=\"cvUnit\"><small>Data platforms and analytics</small><h3>Can people trust the same numbers?</h3><p>I led an Azure data platform in pharmaceuticals and a retail warehouse migration from Netezza to Snowflake. Reporting, reconciliation and ongoing support were part of delivery.</p><p class=\"cvKit\"><b>Selected skills and tools</b> Azure Data Lake, Databricks, Synapse, AWS, Snowflake, Teradata, Power BI and MicroStrategy</p></div><div class=\"cvUnit\"><small>Governance and security</small><h3>Who can use each record?</h3><p>I worked on master data, data quality, cataloging and role-based access. I use classification and ownership to define what applications and people should see.</p><p class=\"cvKit\"><b>Selected skills and tools</b> Informatica, Microsoft Purview, data modeling, metadata, privacy and role-based access control</p></div><div class=\"cvUnit\"><small>Knowledge graphs and AI</small><h3>When should a model help?</h3><p>In manufacturing I worked on knowledge graphs and governed agent tools for migration. I evaluated Fabric graph capabilities and Azure AI Foundry. My personal experiments include local language models and graph-based retrieval.</p><p class=\"cvKit\"><b>Selected skills and tools</b> Ontology modeling, SPARQL, GraphRAG, Model Context Protocol and MLflow</p></div><div class=\"cvUnit\"><small>Engineering and operations</small><h3>Can the client keep it running?</h3><p>I built a recovery framework in retail and automated deployments in gaming. I have used the infrastructure and delivery tools below alongside platform teams.</p><p class=\"cvKit\"><b>Selected skills and tools</b> Python, SQL, Spark, Git, Azure DevOps, Jenkins, Terraform, Docker, Kubernetes and Helm</p></div></div>\n    <div class=\"cvBoundary\"><b>What runs in Northstar</b><p>The local build uses Python, JavaScript, SQLite, Parquet, Delta Lake, an RDF graph and a small question classifier. The public view presents selected results. Cloud platforms and production identity systems are design options.</p>\n    <a href=\"#experience/stack\">See the work by industry →</a></div></details>";
+function projectGallery(){
+ return '<article class="loopLab gallery">'+over('My Projects &nbsp; / &nbsp; Northstar Manufacturing · Fictional case')+
+ '<h1>One customer promise. <em>Four projects.</em></h1>'+
+ '<p class="sub">A customer needs 100 units on the 16:00 truck. We have 60 reserved. The plant has made the other 40, but Quality still needs to release them. Can Sales commit?</p>'+
+ "<div class=\"labDoor\"><div><small>Enterprise in a box · Five shifts</small><h2>What would you change on the factory floor?</h2><p>Move the review earlier, lose a message or take the truck out of service. Follow the effects from a shift supervisor to the executive team.</p></div><a class=\"primary\" href=\"enterprise.html\">Run the Northstar story →</a></div>"+
+ '<section class="flagship"><div>'+over('04 &nbsp; / &nbsp; Flagship · Manufacturing data and AI')+
+ '<h2>Why did we miss dispatch, and what did it cost?</h2>'+
+ '<p>On order O-1001, Quality cleared the last 40 units at 16:25. The shipment left the next morning. The extra freight and customer credit came to <b>$780</b>.</p>'+
+ '<p>See how I would work with the sponsor, buyers and plant teams to choose a solution, connect the applications, secure the release and hand it over. Ask for a private walkthrough to explore the data across three plants.</p>'+
+ "<details class=\"storyResult\"><summary>See the decision</summary><p>The shipment left the next morning. Extra freight was $480 and the credit was $300. Across 346 complete orders, 63 missed cutoff. Fourteen other orders lacked usable records.</p><p class=\"limit\">The private demo runs a local data pipeline, reports, a graph and a read-only question classifier. Procurement, production access and release are simulations.</p></details><details class=\"reviewAsk\" name=\"reviewChoice\" id=\"review-northstar-manufacturing\"><summary aria-label=\"Request private review for Northstar Manufacturing\">Request private review</summary>\n    <div><b>Northstar Manufacturing</b><p>Choose what you’d like to see. Your email app opens a draft for you to review and send.</p>\n    <a href=\"mailto:mkbmohanbk@outlook.com?subject=Walkthrough%20request%20%7C%20Northstar%20Manufacturing&amp;body=Hello%20Mohan%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20arrange%20a%20guided%20walkthrough%20for%20Northstar%20Manufacturing.%0D%0A%0D%0AMy%20role%20and%20organization%20%28optional%29%0D%0A%0D%0AThe%20decision%20I%20am%20evaluating%0D%0A%0D%0AWhat%20I%20would%20like%20to%20see%0D%0A%0D%0AThank%20you.\" aria-label=\"Request a walkthrough for Northstar Manufacturing\">Request a walkthrough ↗</a>\n    <a href=\"mailto:mkbmohanbk@outlook.com?subject=Repository%20access%20request%20%7C%20Northstar%20Manufacturing&amp;body=Hello%20Mohan%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20request%20approval%20to%20review%20selected%20source%20in%20a%20private%20repository%20for%20Northstar%20Manufacturing.%0D%0A%0D%0AMy%20role%20and%20organization%20%28optional%29%0D%0A%0D%0AThe%20decision%20I%20am%20evaluating%0D%0A%0D%0AWhat%20I%20would%20like%20to%20see%0D%0A%0D%0AThank%20you.\" aria-label=\"Request repository access for Northstar Manufacturing\">Request repository access ↗</a>\n    <p>I review each request personally. Source access requires separate approval. Please leave confidential material out.</p>\n    <a href=\"https://www.linkedin.com/in/mohan1983/\" rel=\"noopener noreferrer\" target=\"_blank\">Or message me on LinkedIn ↗</a></div></details></div>"+
+ '<div class="miniReport"><span>Northstar &nbsp; / &nbsp; Sep–Nov 2026</span><b>$60,180</b><p>Extra freight and customer credits</p>'+
+ '<div class="miniBars">'+join([['Alder Works',25385],['Brookfield',22430],['Cedar Ridge',12365]].map(([site,v])=>'<div><span>'+site+'</span><i><i style="width:'+v/25385*100+'%"></i></i><strong>$'+v.toLocaleString('en-US')+'</strong></div>'))+'</div>'+
+ '<div class="miniTotal"><span>346 orders</span><span>63 late</span><span>81.8% on time</span></div></div></section>'+
+ "<div class=\"pilots\"><h3>What I would ask the sponsor to fund</h3><p>Start at one plant. Give Sales a current view of release and allocation before cutoff. Keep the existing order system. Compare missed shipments, extra charges and manual calls against similar orders. Expand only if service improves without bypassing Quality.</p><p><b>Why I can lead this</b> · In pharmaceuticals, I started a data platform as a one-person team and built an eight-person team. That experience shapes how I plan the handover here.</p></div>"+labProjects()+'<div class="labDoor"><div>'+over('Innovation Lab')+'<h2>How would these pieces fit together?</h2><p>Explore a proposed architecture for the same order. Withdraw access or remove a release and watch the decision change.</p></div>'+go('lab','Explore the architecture →','primary')+'</div></article>'
 }
+function labProjects(){return "<section class=\"labProjects\"><h2>Three decisions before dispatch</h2><p class=\"labCaption\">The three original examples now drive a connected simulation. Follow O-1001 from the corrected note through the plant rule and Sales decision to the final invoice.</p><div class=\"projectSet\"><article class=\"projectSheet\"><div class=\"projectStep\">01 &nbsp; / &nbsp; Document evidence</div><h3>Can we trust the order?</h3><p>One note says 100 kits. A correction says 140. Which quantity should reach the production schedule?</p><details class=\"storyResult\"><summary>See the decision</summary><p>Hold both quantities. Show the two source lines to Order Management. Only a corrected, unambiguous note can move to human review.</p><p class=\"limit\">The sample reads four labeled text fields. It cannot authenticate a document or read scans.</p></details><details class=\"reviewAsk\" name=\"reviewChoice\" id=\"review-document-evidence\"><summary aria-label=\"Request private review for Document evidence\">Request private review</summary>\n    <div><b>Document evidence</b><p>Choose what you’d like to see. Your email app opens a draft for you to review and send.</p>\n    <a href=\"mailto:mkbmohanbk@outlook.com?subject=Walkthrough%20request%20%7C%20Document%20evidence&amp;body=Hello%20Mohan%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20arrange%20a%20guided%20walkthrough%20for%20Document%20evidence.%0D%0A%0D%0AMy%20role%20and%20organization%20%28optional%29%0D%0A%0D%0AThe%20decision%20I%20am%20evaluating%0D%0A%0D%0AWhat%20I%20would%20like%20to%20see%0D%0A%0D%0AThank%20you.\" aria-label=\"Request a walkthrough for Document evidence\">Request a walkthrough ↗</a>\n    <a href=\"mailto:mkbmohanbk@outlook.com?subject=Repository%20access%20request%20%7C%20Document%20evidence&amp;body=Hello%20Mohan%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20request%20approval%20to%20review%20selected%20source%20in%20a%20private%20repository%20for%20Document%20evidence.%0D%0A%0D%0AMy%20role%20and%20organization%20%28optional%29%0D%0A%0D%0AThe%20decision%20I%20am%20evaluating%0D%0A%0D%0AWhat%20I%20would%20like%20to%20see%0D%0A%0D%0AThank%20you.\" aria-label=\"Request repository access for Document evidence\">Request repository access ↗</a>\n    <p>I review each request personally. Source access requires separate approval. Please leave confidential material out.</p>\n    <a href=\"https://www.linkedin.com/in/mohan1983/\" rel=\"noopener noreferrer\" target=\"_blank\">Or message me on LinkedIn ↗</a></div></details></article><article class=\"projectSheet\"><div class=\"projectStep\">02 &nbsp; / &nbsp; Procedure graph</div><h3>Which rule applies here?</h3><p>Two plants use the same procedure number. Plant B has a later revision. Should Plant A follow it?</p><details class=\"storyResult\"><summary>See the decision</summary><p>Use Plant A’s approved revision 2, page 4. Plant B uses revision 3, page 7. When two approvals overlap at one site, Quality must resolve the conflict.</p><p class=\"limit\">Plant, date and permission checks use fictional records. The sample cannot reconstruct past approvals.</p></details><details class=\"reviewAsk\" name=\"reviewChoice\" id=\"review-procedure-graph\"><summary aria-label=\"Request private review for Procedure graph\">Request private review</summary>\n    <div><b>Procedure graph</b><p>Choose what you’d like to see. Your email app opens a draft for you to review and send.</p>\n    <a href=\"mailto:mkbmohanbk@outlook.com?subject=Walkthrough%20request%20%7C%20Procedure%20graph&amp;body=Hello%20Mohan%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20arrange%20a%20guided%20walkthrough%20for%20Procedure%20graph.%0D%0A%0D%0AMy%20role%20and%20organization%20%28optional%29%0D%0A%0D%0AThe%20decision%20I%20am%20evaluating%0D%0A%0D%0AWhat%20I%20would%20like%20to%20see%0D%0A%0D%0AThank%20you.\" aria-label=\"Request a walkthrough for Procedure graph\">Request a walkthrough ↗</a>\n    <a href=\"mailto:mkbmohanbk@outlook.com?subject=Repository%20access%20request%20%7C%20Procedure%20graph&amp;body=Hello%20Mohan%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20request%20approval%20to%20review%20selected%20source%20in%20a%20private%20repository%20for%20Procedure%20graph.%0D%0A%0D%0AMy%20role%20and%20organization%20%28optional%29%0D%0A%0D%0AThe%20decision%20I%20am%20evaluating%0D%0A%0D%0AWhat%20I%20would%20like%20to%20see%0D%0A%0D%0AThank%20you.\" aria-label=\"Request repository access for Procedure graph\">Request repository access ↗</a>\n    <p>I review each request personally. Source access requires separate approval. Please leave confidential material out.</p>\n    <a href=\"https://www.linkedin.com/in/mohan1983/\" rel=\"noopener noreferrer\" target=\"_blank\">Or message me on LinkedIn ↗</a></div></details></article><article class=\"projectSheet\"><div class=\"projectStep\">03 &nbsp; / &nbsp; Order decision agent</div><h3>Can Sales promise all 100?</h3><p>The plant made 40 kits. Quality released them, but the warehouse has allocated just 15. Sales already has 60 reserved.</p><details class=\"storyResult\"><summary>See the decision</summary><p>Only 75 are backed. Warehouse must allocate 25 more. Even with 100 allocated, a missing truck blocks the proposal. Sales makes the final commitment.</p><p class=\"limit\">A fixed rule produces a hold or a draft. It cannot place an order or send a message.</p></details><details class=\"reviewAsk\" name=\"reviewChoice\" id=\"review-order-decision-agent\"><summary aria-label=\"Request private review for Order decision agent\">Request private review</summary>\n    <div><b>Order decision agent</b><p>Choose what you’d like to see. Your email app opens a draft for you to review and send.</p>\n    <a href=\"mailto:mkbmohanbk@outlook.com?subject=Walkthrough%20request%20%7C%20Order%20decision%20agent&amp;body=Hello%20Mohan%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20arrange%20a%20guided%20walkthrough%20for%20Order%20decision%20agent.%0D%0A%0D%0AMy%20role%20and%20organization%20%28optional%29%0D%0A%0D%0AThe%20decision%20I%20am%20evaluating%0D%0A%0D%0AWhat%20I%20would%20like%20to%20see%0D%0A%0D%0AThank%20you.\" aria-label=\"Request a walkthrough for Order decision agent\">Request a walkthrough ↗</a>\n    <a href=\"mailto:mkbmohanbk@outlook.com?subject=Repository%20access%20request%20%7C%20Order%20decision%20agent&amp;body=Hello%20Mohan%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20request%20approval%20to%20review%20selected%20source%20in%20a%20private%20repository%20for%20Order%20decision%20agent.%0D%0A%0D%0AMy%20role%20and%20organization%20%28optional%29%0D%0A%0D%0AThe%20decision%20I%20am%20evaluating%0D%0A%0D%0AWhat%20I%20would%20like%20to%20see%0D%0A%0D%0AThank%20you.\" aria-label=\"Request repository access for Order decision agent\">Request repository access ↗</a>\n    <p>I review each request personally. Source access requires separate approval. Please leave confidential material out.</p>\n    <a href=\"https://www.linkedin.com/in/mohan1983/\" rel=\"noopener noreferrer\" target=\"_blank\">Or message me on LinkedIn ↗</a></div></details></article></div></section>"}
 function loopDemo(){
  const n=u.labCase,j=u.labPart,done=u.labDone&&n===0
  const [label,title,reason,status,task]=labCases[n]
@@ -3519,7 +3592,7 @@ function loopDemo(){
  ['Feedback',done?'Decision recorded locally':task]]
  return '<article class="loopLab">'+over('Innovation Lab · Interactive architecture · Fictional order O-1001')+
  '<h1>Data, knowledge and agents <em>in one decision</em></h1>'+
- labProjects()+
+ '<div class="labDoor"><div>'+over('My Projects · Four working examples')+'<h2>See the decisions behind the order</h2><p>Check the document, follow the rule and test the promise. Then see what delays cost across three plants.</p></div>'+go('projects','Explore My Projects →','primary')+'</div>'+
  '<h2 class="labWalk">Follow one order from request to approval</h2>'+
  sub('The warehouse has 60 units and the plant made 40 more. Change one condition to see how the production record and the signed procedure affect what Sales can promise.')+
  '<div class="loopChoices" role="group" aria-label="Change one condition">'+join(labCases.map(([s],i)=>btn('labCase:'+i,s,'chip',i===n)))+'</div>'+
@@ -3556,7 +3629,7 @@ function exploreDirectory(){
  '<div class="exploreList">'+join(topics.map(([url,label,title,descr])=>go(url,over(label)+'<h2>'+title+' <span>↗</span></h2><p>'+descr+'</p>')))+'</div></article>'
 }
 function topLinks(){
- if(exploreSide()||page()==='lab')return ''
+ if(exploreSide()||['projects','lab'].includes(page()))return ''
 if(engageSide()){
  const landing=location.hash==='#ideas'
  const items=landing?[['ideas','Contract options'],...offers.map(o=>['ideas/'+o.key,o.short]),['ownership','What I own']]:[['ideas','Contract options'],...engageSteps.map(([key],i)=>[workRoute(i,u.terrain),phaseLabel(u.terrain,i)[0]])]
@@ -3740,6 +3813,7 @@ function aboutProfile(){
  '<h2>I build enterprise architecture practices and data and AI platforms.</h2>'+
  sub('I start with your customers and strategy. I follow the work across departments and look for decisions nobody owns, repeated tasks and competing investments. With leadership, I design how the business should operate and help teams put that design into practice.')+
  sub('In pharmaceuticals, I started the enterprise data platform as a team of one. I moved the business from separate data marts to a shared data hub, hired the eight-person team and set up how we handled support, security, privacy and governance.')+
+sub('I wanted to know whether an AI answer could be traced back to the document behind it. On my own time, I built a document parser, connected records in a knowledge graph and experimented with local language models.')+
 sub('In my LinkedIn series <em>Data to Wisdom</em>, I ask how a business gets from a number on a screen to a decision it can stand behind.')+philosophy()+
 '<div class="aboutMore">'+
 fold('journey','What my career taught me',
@@ -3763,9 +3837,10 @@ go('story','Try the fictional order decision →','textlink'))+'</div>'+
  story('Engineering and automation','I automate recurring work such as source mapping, quality checks, refreshes, deployments, backups and workload management. I review usage and cost with owners to find resources we can resize or retire.')+
  story('Tools I’ve used or evaluated','My work spans data modeling with erwin, ER/Studio and PowerDesigner, and integration with Informatica, Talend, Ab Initio, DataStage, Data Factory, Glue, Dataflow and dbt. I also work with lakehouse designs, Delta and Iceberg tables, Avro, Spark, Kafka and graph technologies.')+
  go('experience/stack','Explore my technology background →','textlink'))+
- fold('teaching','How I teach and keep learning',
+ fold('teaching','How I learn a new skill and pass it on',
+ story('Start with a real question','I study the unfamiliar parts, build a small working example and ask a specialist to challenge my assumptions. In Northstar, I use two plants with the same procedure number to show why the newest document can still be the wrong one.')+
  story('Teaching across teams and regions','As a freelance corporate trainer I taught Teradata to more than 1,000 people. Working with teams in technology services and banking taught me to explain the same platform to people with very different responsibilities.')+
- story('Professional communities','I take part in the Gartner CDAO Governing Body, Gartner CIO, IDC CIO, GDS and CDO Magazine communities. I also study knowledge graphs and secure AI through personal experiments.')+
+ story('Professional communities','I take part in the Gartner CDAO Governing Body, Gartner CIO, IDC CIO, GDS and CDO Magazine communities.')+
  go('graph','See my personal knowledge graph project →','textlink'))+'</div>'+
  group(go('story','Follow one decision →','textlink')+go('record','Explore my career →','textlink')+go('competencies','Decisions I’ve led →','textlink'))+'</article>'
 }
@@ -3820,10 +3895,23 @@ function mandateChoice(b,standalone=false){
  return '<section class="mandateChoice">'+(standalone?'':over('Contract engagements')+'<h2>What would you like me to own?</h2>')+
  choose('remit',contractRoles.map(r=>r[0]),n)+'<div aria-live="polite" class="contractRead"><h3>'+why+'</h3>'+row('My role',work)+row('What you keep',exit)+row('Start here',ask)+group(go(url,proof+' →','textlink')+contact())+'</div></section>'
 }
+function startingPoint(){
+ const pick=u.startingPoint??0;
+ const [what,approach,keep,proof,link,industry]=[
+  ['You need a first working service.','I start with one decision that depends on spreadsheets or a single expert. I agree the measure with the sponsor, build the first working service with engineers and recruit or coach its owners.','A working release, a cost baseline and a team that can support it.','I started a pharmaceutical data platform as a team of one, built an eight-person team and helped bring reporting from days to hours.','experience/pharma','Pharmaceuticals'],
+  ['The business must keep running during the change.','I trace one transaction through the current applications, decide what to retain and move one workload at a time. We reconcile old and new results and rehearse the way back before switching over.','A migration decision, tested integrations, a rollback plan and named operating owners.','I led a five-month retail data warehouse migration, built integrations and brought the client and delivery partner together for architecture decisions.','stories/retail-migration','Retail migration']
+ ][pick]
+ return '<section class="mandateChoice entryPoint">'+over('Where we begin')+'<h2>What are you starting with?</h2>'+
+ choose('startingPoint',['We’re starting from scratch','We have systems to modernize'],pick)+
+ '<div aria-live="polite"><h3>'+what+'</h3><p>'+approach+'</p>'+
+ '<p><b>What you keep</b> &nbsp;'+keep+'</p><div class="startProof">'+over(industry)+'<p>'+proof+'</p>'+
+ go(link,'Read the engagement →','textlink')+'</div></div></section>'
+}
+
 function contractHome(){
  return '<article class="engageView contractHome">'+over('Engage · Contract and advisory work')+'<h1>What do you need <em>someone to own?</em></h1>'+
 sub('Choose the responsibility you want me to take on. I can review one investment independently or work with your team until it can run the service.')+
- mandateChoice(3,true)+
+ startingPoint()+mandateChoice(3,true)+
  '<section class="scopeTerms">'+over('Agreeing the work')+'<h2>How we start</h2>'+
  row('First conversation','Bring one decision, its deadline and the people it affects. We agree which result matters and what evidence would justify spending more.')+
  row('Before work begins','We agree the sponsor, scope, responsibilities, access, fees, milestones and acceptance criteria. You can commission an independent review on its own.')+
@@ -3856,19 +3944,37 @@ return '<div class="wrap sheet enterpriseProof">'+over('Enterprise architecture 
 group(go('story','See a fictional decision worked through →','textlink'))+'</div>'
 }
 function journey(late){
+ const t=late?'17:00':'13:00', allocated=(u.allocationCase??0)===1, ready=allocated&&!late;
+ const amount=ready?100:60;
+ const outcome=late?'Replan the delivery':ready?'Ask Dispatch to confirm capacity':'Ask Warehouse to confirm allocation';
  const steps=[
- ['Data','What did we record?','Sales requested 100 units. Inventory shows 60 available. Production logged another 40 at 11:00.','Keep the order, batch and inventory records separate. Manufacturing an item does not release it.'],
- ['Context','Which facts belong together?','The order and batch belong to the same plant. The truck leaves at 16:00. The release record is signed at '+(late?'17:00.':'13:00.'),'Match the site, batch and time. A signature for a different plant cannot release these units.'],
- ['Information','What can we say before dispatch?',late?'At 16:00, only the original 60 have release evidence. The remaining 40 are still on hold.':'At 13:00, all 100 have release evidence. The warehouse still needs to confirm allocation.','A report must say when the information was valid. Sales sees yesterday’s screen.'],
- ['Knowledge','What rule governs the promise?','Connect the order, batch, applicable procedure and Quality decision in a knowledge graph. A release and a warehouse allocation are both required.','Only Quality signs the release. Sales can read the approved status and make a commitment once dispatch confirms it.'],
- ['Intelligence','What explains the missed cutoff?',late?'The approval came an hour after departure. A faster screen alone could never have saved this shipment.':'Quality signed three hours before departure. Compare when Sales learned of it with when dispatch could still act.','AI can summarize the permitted records and flag missing evidence. People check the underlying facts.'],
- ['Wisdom','Where should we invest?',late?'Defer the purchase. Ask Quality to examine the queue and agree when a planner should escalate a delay.':'Test the existing screen first. Fund a connection only if earlier visibility changes the dispatch decision.','The sponsor weighs avoided delays against cost, operational risk and the ability to keep working manually.'],
- ['Action','What changes on the next order?',late?'Planning flags a likely delay. Sales agrees a revised date with the customer. Quality retains independent release authority.':'Dispatch checks allocation. Sales confirms the date only with evidence. If the feed fails, staff follow the agreed manual route.','Record the actual departure and any extra cost. Operations compares the outcome with the original promise and uses it to improve the next decision.']]
- const i=u.wisdom??0,[name,title,body,rule]=steps[i]
- return '<section class="wisdomPanel">'+over('How I make a decision')+'<h2>From a factory record to a customer promise</h2>'+sub('Data tells us what happened. Context and rules tell us what it means. Wisdom is knowing when a change is worth making. Select a step to see who can act and how the outcome informs the next order.')+
- '<div class="wisdomSteps">'+join(steps.map(([label],j)=>btn('wisdom:'+j,'<small>'+n2(j+1)+'</small>'+label,'wisdomBtn',i===j)))+'</div>'+
- '<div aria-live="polite" class="wisdomRead">'+over(name+' · '+(late?'17:00':'13:00')+' release')+'<h3>'+title+'</h3><p>'+body+'</p><p>'+rule+'</p>'+group(btn('wisdom:'+((i+1)%7),i===6?'Return to data ↺':'Next · '+steps[i+1][0]+' →','small')+go('lab','Explore the technology →','textlink'))+'</div></section>'
+ ['Data','What did the systems actually record?','The order calls for 100 kits. Inventory has reserved 60. Production recorded 40 more at 11:00.','I start with the original entries. “Made”, “released” and “allocated” can all refer to the same 40 kits.','Order entry · Inventory · Production'],
+ ['Context','Do those records belong together?','This order is for Plant A. The 40 kits belong to its batch B-40. The dispatch cutoff is 16:00. A release from Plant B cannot cover this batch.','I match the plant, batch, date and decision time before combining records.','Planning · Site and time'],
+ ['Information','What could Sales count at 15:45?',`The warehouse could support ${amount} of the 100 kits. ${late?'The 17:00 release was still in the future.':ready?'All 40 additional units had been assigned by then.':'A release existed, but the last 40 were still awaiting allocation.'}`,'I put a time and an owner beside the number. A report compiled tomorrow must not silently change what Sales knew today.','Warehouse · Available to promise'],
+ ['Knowledge','Which rule decides what counts?','At Plant A, procedure PR-17 revision 2 requires Quality to release the batch before Warehouse can assign it. The graph connects that rule to this order.','I connect each claim to the underlying record and the person authorized to change it. Plant B uses a different revision.','Quality · PR-17 · Page 4'],
+ ['Intelligence','What is the first missing piece?',late?'Quality had not signed when the truck closed. A faster dashboard would still show a hold.':ready?'The warehouse has assigned all 100. The remaining uncertainty is truck space.':'Quality signed at 13:00. The issue to investigate is the handoff to Warehouse.','AI can summarize the evidence and suggest the next call. A fixed rule determines whether a draft is permitted.','Assistant · Explain and recommend'],
+ ['Wisdom','Which change is worth paying for?',late?'Keep the existing system. Check shift coverage and the review queue before spending on faster updates.':ready?'Test whether a capacity check prevents a bad promise before replacing the order system.':'First test a warehouse alert with the existing system. Fund an integration only if the delay is repeated and the cost justifies it.','I take the sponsor a small, reversible trial. We measure missed trucks, customer credits, manual calls and overtime together.','Sponsor · Investment decision'],
+ ['Action','What changes on the next order?',late?'Planning escalates a likely delay earlier. Sales offers a revised date once Dispatch confirms it.':ready?'Dispatch verifies a slot and Sales rechecks the order before confirming. The assistant cannot send the promise.':'Warehouse checks the last 40. Until it allocates them, Sales keeps the promise on hold.','Operations logs the departure and charges. I bring the result back to the sponsor. If we only moved the queue to another team, we change the plan.','Operations · Learn from the outcome']
+ ];
+ const i=u.wisdom??0,[name,headline,detail,work,owner]=steps[i];
+ const nodes=[
+ ['Order','100 requested',0],['Batch B-40','Plant A · 40 made',1],['PR-17','Rev 2 · p. 4',3],['Quality',late?'Pending at 15:45':'Signed at 13:00',4],['Warehouse',amount+' assigned',2],['Sales',ready?'Check truck':'Hold',6]
+ ];
+ const edges=['needs','governed by','requires','enables','informs'];
+ return `<section class="wisdomPanel decisionPath">${over('Data to Wisdom · A separate timing exercise')}
+ <h2>When does “made” become “ready to promise”?</h2>
+ <p class="dwStart">The same factory records can lead to different decisions. Change the timing, then follow the evidence from the order to the person who can act.</p>
+ <div class="dwInputs"><div><b>Quality release</b>${choose('timing',['Signed at 13:00','Signed at 17:00'],+late)}</div>
+ <div><b>Warehouse at 15:45</b>${late?'<p>Waiting for Quality. Assignment is blocked.</p>':choose('allocationCase',['40 pending','40 allocated'],+allocated)}</div></div>
+ <div class="dwVerdict" aria-live="polite"><div><small>Allocated at 15:45</small><strong>${amount} / 100 kits</strong></div><div><small>Next decision</small><strong>${outcome}</strong></div></div>
+ <div class="dwCap"><b>Knowledge graph</b> <span>Select a record to see why it matters.</span></div>
+ <div class="dwGraph">${join(nodes.map(([k,text,target],idx)=>(idx?`<span class="dwEdge"><span>${edges[idx-1]}</span><i aria-hidden="true"></i></span>`:'')+btn('wisdom:'+target,`<b>${k}</b><span>${text}</span>`,'dwNode'+((idx===3&&late)||(idx===4&&!ready)?' pending':''),target===i)))}</div>
+ <div class="wisdomSteps">${join(steps.map(([k],j)=>btn('wisdom:'+j,`<small>${n2(j+1)}</small>${k}`,'wisdomBtn',i===j)))}</div>
+ <div aria-live="polite" class="wisdomRead"><div>${over(owner)}<h3>${headline}</h3><p>${detail}</p></div><div class="dwWork"><b>My part</b><p>${work}</p></div></div>
+ ${group(btn('wisdom:'+((i+1)%7),i===6?'Return to the records ↺':'Next · '+steps[i+1][0]+' →','small')+'<a class="textlink" href="enterprise.html">Compare five production shifts →</a>')}
+ <p class="dwNote">This example isolates a decision at 15:45. The five-shift simulation uses its own release times and invoice records.</p></section>`;
 }
+
 function procedureChecks(){
  const library=['A PR-17 r1 retired p2','A PR-17 r2 approved p4','B PR-17 r3 approved p7','C PR-17 r1 retired p8','D PR-17 r1 approved p1','D PR-17 r2 approved p2']
  const index=new Map()
@@ -3911,10 +4017,10 @@ async function copyIntroduction(){
 }
 function overview(){
 return '<div class="wrap arrival"><div class="arrivalMain founder"><section class="profilePromise">'+over('Forward Deployed Enterprise Architect')+
-'<p class="meaning">I work inside your business, from the first decision to the handover.</p><h1>I help you decide what to build. <em>Then I build it with your team.</em></h1>'+
-sub('In pharmaceuticals, I built one place for company reports, hired an eight-person team and led the group that set priorities.')+
+'<p class="meaning">I learn your business from the people doing the work. When I need a new skill, I teach myself by building.</p><h1>I help you decide what to build. <em>Then I build it with your team.</em></h1>'+
+sub('I build enterprise architecture practices and data and AI platforms. In pharmaceuticals, I started with a team of one and built the eight-person team that ran the platform.')+
 '<div class="proofline">'+join([['Days → hours','Pharmaceuticals','Time to produce reports','pharma'],['500+','Pharmaceuticals','People given access to reports','pharma'],['24 to 4 hours','Retail','Time to restore the reporting system','retail-recovery']].map(([v,n,k,r])=>go('experience/'+r,'<strong>'+v+'</strong><small>'+k+'</small><span>'+n+'</span>')))+'</div>'+
-'<div class="profileActions">'+go('ideas','How to hire me →','primary')+contact()+go('story','See one decision worked through →','textlink')+go('record','My experience →','textlink')+'</div></section>'+valuePrompt()+
+'<div class="profileActions">'+go('ideas','Start a new build or modernize →','primary')+contact()+go('story','Data to Wisdom · Try one decision →','textlink')+go('record','My experience →','textlink')+'</div></section>'+valuePrompt()+
 offeringList()+'</div>'+managerQuote()+'</div>'
 }
 function orderStory(){
@@ -4239,13 +4345,13 @@ function trackSection(){
 }
 function paint(){
  let focus=document.activeElement?.dataset?.a,y=window.scrollY
- const deeper=exploreSide(),engaged=engageSide(),isLab=page()==='lab'
- document.body.classList.toggle('exploring',deeper||isLab)
- $('mainChoice').innerHTML=go('overview','My profile',!deeper&&!engaged&&!isLab?'here':'')+go('ideas','Engage',engaged?'here':'')+go('lab','Innovation Lab',isLab?'here':'')+go('explore','Explore more',deeper?'here':'')
+ const deeper=exploreSide(),engaged=engageSide(),isLab=page()==='lab',isProjects=page()==='projects'
+ document.body.classList.toggle('exploring',deeper||isLab||isProjects)
+ $('mainChoice').innerHTML=go('overview','My profile',!deeper&&!engaged&&!isLab&&!isProjects?'here':'')+go('ideas','Engage',engaged?'here':'')+go('projects','My Projects',isProjects?'here':'')+go('lab','Innovation Lab',isLab?'here':'')+go('explore','Explore more',deeper?'here':'')
  $('tabs').innerHTML=topLinks()
  const expanded=[...document.querySelectorAll('article details[open]')].map(d=>d.dataset.disclosure||d.dataset.employer||d.closest('article').id)
  document.body.classList.toggle('brief',briefPage())
- $('content').innerHTML=(briefPage()?profileView():isLab?loopDemo():page()==='technical'?technicalDelivery():page()==='ownership'?ownershipView():page()==='modernize'?modernizationView():engaged?engagement(engagePages.indexOf(page())):deeper?extraPage():page()==='stories'?stories():experience())+invitation()
+ $('content').innerHTML=(briefPage()?profileView():isProjects?projectGallery():isLab?loopDemo():page()==='technical'?technicalDelivery():page()==='ownership'?ownershipView():page()==='modernize'?modernizationView():engaged?engagement(engagePages.indexOf(page())):deeper?extraPage():page()==='stories'?stories():experience())+((briefPage()||isProjects)?cvClosingPanel:"")+invitation()
  if(briefPage())document.querySelectorAll('article details').forEach(d=>d.open=d.hasAttribute('data-keep')||expanded.includes(d.dataset.disclosure||d.dataset.employer||d.closest('article').id))
  const mobile=document.querySelector('.tocBtn')
  mobile.setAttribute('aria-expanded',String(!!u.menu));mobile.dataset.a='menu:'+(u.menu?0:1);mobile.textContent=u.menu?'Close contents −':'Contents ＋'
@@ -4290,7 +4396,7 @@ if(engagePages.includes(page())){
  if(page()==='stories'){u.story=segment==='manufacturing'?1:segment==='retail-migration'?2:0;u.work=u.story}
  if(['experience','stories'].includes(page())&&u.work<3)u.mandate=2-u.work
  document.title='Mohan Kumar Boregowda | Forward Deployed Enterprise Architect · '+pages[page()]
- $('footerNote').textContent=page()==='lab'?'Interactive design · Fictional data · Local simulation':engageSide()?'Proposed approach · Illustrative examples and career experience are labeled separately':page()==='graph'?'Personal project · Independent experimentation':exploreSide()?'Northstar Industries · Fictional example':'Career results reported by Mohan Kumar Boregowda'
+ $('footerNote').textContent=page()==='projects'?'Project summaries · Fictional manufacturing data':page()==='lab'?'Interactive design · Fictional data · Local simulation':engageSide()?'Proposed approach · Illustrative examples and career experience are labeled separately':page()==='graph'?'Personal project · Independent experimentation':exploreSide()?'Northstar Industries · Fictional example':'Career results reported by Mohan Kumar Boregowda'
  if(page()==='atlas'&&k>=0&&k!==u.studio){u.studio=Math.max(0,k);u.item=u.studio===0?u.focus:u.studio===11?[0,1,2,2,3,4,5][u.impact]:0} 
  if(page()==='atlas'){u.detail=Number(location.hash.split('/')[3]==='detail');u.compare=0}
  const focusRole=page()==='atlas'&&document.activeElement?.dataset?.a?.startsWith('role:')

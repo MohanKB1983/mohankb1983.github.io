@@ -2566,9 +2566,17 @@ function leadNav(detail){
 function partnerGuide(){
  const [who,title,ask,receipt,example]=partnerRoles[u.party], [stage,q,workPlan,gate]=onboardSteps[u.onboard]
  return '<div class="wrap sponsorPage partnerGuide">'+leadNav(true)+
- over('New technology &nbsp; / &nbsp; Partner delivery')+
- '<h1>Each supplier has delivered. <em>Does the whole service work?</em></h1>'+
- sub('In this separate partner exercise, Northstar is a fictional manufacturer. Its factory records a Quality release, but Sales sees an overnight copy. A truck can leave before the order screen updates. I bring the client and suppliers together to prove the whole handoff on one order.')+group(go('stories/retail-migration','My five-month retail migration →','textlink')+go('fdea','How I work with field engineers →','textlink'))+
+ over('Technology &amp; delivery partners &nbsp; / &nbsp; My experience')+
+ '<h1>How I led a migration <em>with a retail client and its partner</em></h1>'+
+ sub('I led the architecture for a five-month retail migration with 25+ engineers from the retailer and its delivery partner. Every two weeks, we met to settle design decisions. I also built data integrations alongside the team. Data processing time fell 20%.')+
+ group(storyLink(2,'Read the retail migration decision →')+go('fdea','How I work with field engineers →','textlink'))+
+ '<section class="partnerProof">'+over('Other engagements')+'<h2>Where I have done this work</h2>'+
+ row('Pharmaceuticals','I worked across business and technology teams with vendors including Microsoft, SAP, Databricks and Informatica. I led user acceptance for reporting and established the platform support model.')+
+ row('Manufacturing','I evaluated cloud and AI platforms for business fit, cost, security, access and scale. I established the Architecture Review Board and its decision records.')+
+ group(go('experience/stack','Technology experience →','textlink'))+'</section>'+
+ '<section class="partnerBlock">'+over('Northstar &nbsp; / &nbsp; Fictional partner exercise')+
+ '<h2>Each supplier has delivered. Does the whole service work?</h2>'+
+ sub('At Northstar, the factory records a Quality release, but Sales sees an overnight copy. A truck can leave before the order screen updates. I bring the client and suppliers together to test the handoff on one order.')+'</section>'+
  group(go('lead','See the original problem →','textlink')+leg(7,'Explore the separate planning exercise →'))+
  '<section class="partnerBlock">'+over('01 / Responsibilities')+'<h2>Who owns the gap?</h2>'+
  sub('I give every team the same evidence and one acceptance test. Select a participant to see what I ask for and who handles an exception.')+
@@ -2583,11 +2591,6 @@ function partnerGuide(){
  row('During the pilot','I review defects with the operator and delivery leads. Each item has a business impact, one owner, a due date and evidence required to close it.')+
  row('At design review','I bring interface decisions, supplier dependencies, risks and alternatives to the Architecture Review Board. Procurement and the sponsor settle commercial changes.')+
  row('At handover','The receiving service owner witnesses the fallback and accepts or rejects support. The client release authority makes the production decision.')+'</section>'+
- '<section class="partnerProof">'+over('My experience &nbsp; / &nbsp; Selected engagements')+'<h2>Where I have done this work</h2>'+
- row('Pharmaceuticals','I worked across business and technology teams with vendors including Microsoft, SAP, Databricks and Informatica. I led user acceptance for reporting and established the platform support model.')+
- row('Retail migration','I brought internal and external engineers together for architecture reviews every two weeks during a five-month migration. I also built data integrations with the team.')+
- row('Manufacturing','I evaluated cloud and AI platforms for business fit, cost, security, access and scale. I established the Architecture Review Board and its decision records.')+
- group(storyLink(2,'Read the retail migration decision →')+go('experience/stack','Technology experience →','textlink'))+'</section>'+
  '<section class="end"><h2>Which supplier handoff needs a single owner?</h2>'+group(go('lead','Back to the sponsor decision →','primary'))+'</section></div>'
 }
 function lead(){
@@ -3562,7 +3565,7 @@ return '<article class="engageView buyerAI"><div class="engageTop">'+over('AI st
  '<p><strong>Hold the purchase.</strong> Quality released the batch at 16:25. An instant message could never have saved the 16:00 truck.</p>'+
  row('Measure the problem','Across 12 weeks, 14 late orders missed the Quality checkpoint first. Their charges came to $12,515. We still need to know why they were delayed.')+
  row('Test the simplest fix','Check reviewer coverage and reserved time first. If finding procedures is slow, compare reliable search with an assistant that cites the approved version.')+
- row('Set a limit','A $3,000 trial would have to prevent about 24% of those charges over a comparable period. Stop if the work moves to another queue or a required check is missed.')+
+ row('Set a limit','If orders waited for a reviewer, test an earlier Quality review slot. A $3,000 scheduling trial would need to prevent about 24% of those charges over 12 comparable weeks. Stop if delays move to another queue or a required check is missed.')+
  row('Keep ownership clear','Quality releases the batch. Operations checks departures. Finance verifies the benefit before the sponsor funds a rollout.')+
  '<a class="textlink" href="enterprise.html#baseline/investment">Change the assumptions in Northstar →</a></div></details>'+
  '<details id="returnExample" class="adviceExample"><summary>One customer return, three ways to use AI</summary><div>'+
@@ -4507,7 +4510,7 @@ if(engagePages.includes(page())){
  if(page()==='experience'&&!locationSafeStack()){u.work=Math.max(0,work.findIndex(x=>x.id===segment));if(u.work<3)u.story=u.work}
  if(page()==='stories'){u.story=segment==='manufacturing'?1:segment==='retail-migration'?2:0;u.work=u.story}
  if(['experience','stories'].includes(page())&&u.work<3)u.mandate=2-u.work
- document.title='Mohan Kumar Boregowda | Forward Deployed Enterprise Architect · '+pages[page()]
+ document.title='Mohan Kumar Boregowda | Forward Deployed Enterprise Architect · '+(partnerPage()?'Technology & delivery partners':pages[page()])
  $('footerNote').textContent=page()==='projects'?'Project summaries · Fictional manufacturing data':page()==='lab'?'Interactive design · Fictional data · Local simulation':engageSide()?'Proposed approach · Illustrative examples and career experience are labeled separately':page()==='graph'?'Personal project · Independent experimentation':exploreSide()?'Northstar · Fictional example':'Career results reported by Mohan Kumar Boregowda'
  if(page()==='atlas'&&k>=0&&k!==u.studio){u.studio=Math.max(0,k);u.item=u.studio===0?u.focus:u.studio===11?[0,1,2,2,3,4,5][u.impact]:0} 
  if(page()==='atlas'){u.detail=Number(location.hash.split('/')[3]==='detail');u.compare=0}

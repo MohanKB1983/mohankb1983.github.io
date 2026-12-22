@@ -951,6 +951,31 @@ a.bizInvite{display:block;border-left:3px solid var(--cyan);padding:11px 16px;ba
 .wisdomPair a{padding-top:10px}.contractHome .chip,.mandateChoice .chip{font-size:14px;line-height:1.3;padding:8px 10px}
 .contractRead .row span,.scopeTerms .row span,.eaMore .row span{font-size:14px}
 }
+.founder #valueAnswer{margin-top:16px;border:0;border-top:var(--rule);padding:15px 0 0;scroll-margin-block:16px}
+#valueAnswer .answerTag,.projectStep{color:var(--cyan);font-size:12px;font-weight:650;letter-spacing:.09em;text-transform:uppercase;line-height:1.4}
+#valueAnswer h3{font-size:clamp(19px,1.55vw,23px);margin:6px 0}
+#valueAnswer .answerLead{margin:0 0 6px;color:var(--ink);font-size:16px;line-height:1.46}
+#valueAnswer summary{cursor:pointer;color:var(--cyan);padding:10px 0 2px;font-size:15px;font-weight:600}
+#valueAnswer .row{grid-template-columns:1fr;gap:4px;padding:12px 0}
+#valueAnswer .group{flex-wrap:wrap;gap:8px 18px;margin:8px 0}
+#valuePicker button:hover:not([aria-pressed=true]){background:#1d394b}
+#valuePicker button[aria-pressed=true]{box-shadow:inset 3px 0 var(--cyan)}
+.founder .profileActions{margin-top:18px}
+.labProjects{margin:24px 0 30px;padding-bottom:24px;border-bottom:var(--rule)}
+.labProjects .labCaption{font-size:15px;line-height:1.5;margin:0 0 14px;max-width:75ch}
+.labProjects h2{margin-bottom:6px}
+.projectSet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.projectSheet{display:flex;flex-direction:column;min-width:0;background:#142a3e;border:var(--rule);border-radius:12px;padding:clamp(16px,1.6vw,24px)}
+.projectSheet h3{font-size:clamp(19px,1.55vw,24px);margin:9px 0;line-height:1.23}
+.projectSheet p{font-size:15px;line-height:1.5;padding-bottom:16px}
+.projectLinks{display:flex;gap:4px 16px;align-items:center;flex-wrap:wrap;margin-top:auto}
+.projectLinks a{display:inline-flex;align-items:center;min-height:44px;color:var(--cyan);font-size:15px;font-weight:600}
+.projectLinks .demoLink{padding:8px 13px;border-radius:7px;border:1px solid #508789;background:#1c404b;color:#bce4da}
+.projectLinks a:hover{text-decoration:underline;text-underline-offset:4px}
+.projectLinks .demoLink:hover{background:#29545e}
+.loopLab .labWalk{margin-bottom:8px}
+@media(max-width:940px){.projectSet{grid-template-columns:1fr}.labProjects{margin:18px 0 24px}.projectSheet p{padding-bottom:10px}}
+@media(max-width:470px){#valueAnswer .answerLead{font-size:15px}.projectSheet h3{margin:6px 0}}
 </style></head>
 <body><a href="#content" class="skip">Skip to content</a>
 <header><div class="wrap top"><a href="#overview" class="brand"><i><b>M</b></i><span>Mohan Kumar Boregowda<small>Forward Deployed Enterprise Architect</small></span></a><nav id="mainChoice" aria-label="Portfolio"></nav><a class="textlink headerContact" href="https://www.linkedin.com/in/mohan1983/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></header>
@@ -3450,6 +3475,20 @@ const labParts=[
  ['Agent loop','Ask → check → draft','What can the assistant do?','A Sales user asks about the order in the application. A registered skill checks the order, applicable rule and allocation. It can draft a response or explain a hold. Sales owns the commitment.','The workflow checks authority and evidence again before any action. A refusal or correction goes to the accountable owner. Approved outcomes return as events.','Inspect MCP and engines'],
  ['MCP & engines','Scoped tools','Who authorizes each operation?','An MCP client calls named tools exposed by a Model Context Protocol server. The tools request permitted facts from the graph, data services and business systems. The owning service checks the caller’s current rights.','The model receives only the allowed result. It cannot issue an unrestricted query or release goods. The order application records a human decision and emits the outcome.','Back to source records']
 ]
+function labProjects(){
+ const demos=[
+ ['document-evidence','Document evidence','Can we trust the order?','Change the quantity in an order note. The parser shows which line supplied each value and flags conflicting amounts before anyone enters the order.'],
+ ['procedure-graph','Procedure graph','Which rule applies here?','Look up the same procedure at two plants. See which revision and page apply, then try conflicting approvals to see when Quality must step in.'],
+ ['order-decision-agent','Order decision agent','Can Sales promise 100 units?','Put 40 units on hold or take the truck out of service. A rule-based assistant explains who needs to act and drafts a proposal only when the evidence agrees.']
+ ]
+ return '<section class="labProjects" aria-labelledby="demosTitle"><h2 id="demosTitle">Three projects you can try</h2>'+
+ '<p class="labCaption">Each demo runs in your browser with fictional data. Open the source on GitHub to see the rules and tests.</p>'+
+ '<div class="projectSet">'+join(demos.map(([slug,name,question,description],i)=>
+ '<article class="projectSheet"><div class="projectStep">'+n2(i+1)+' &nbsp; / &nbsp; '+name+'</div><h3>'+question+'</h3><p>'+description+'</p>'+
+ '<div class="projectLinks"><a class="demoLink" href="https://mohankb1983.github.io/'+slug+'/" target="_blank" rel="noopener noreferrer" aria-label="Live demo for '+name+' (opens in a new tab)">Live demo ↗</a>'+
+ '<a href="https://github.com/MohanKB1983/'+slug+'" target="_blank" rel="noopener noreferrer" aria-label="Source code for '+name+' on GitHub (opens in a new tab)">Source code ↗</a></div></article>'
+ ))+'</div></section>'
+}
 function loopDemo(){
  const n=u.labCase,j=u.labPart,done=u.labDone&&n===0
  const [label,title,reason,status,task]=labCases[n]
@@ -3480,7 +3519,9 @@ function loopDemo(){
  ['Feedback',done?'Decision recorded locally':task]]
  return '<article class="loopLab">'+over('Innovation Lab · Interactive architecture · Fictional order O-1001')+
  '<h1>Data, knowledge and agents <em>in one decision</em></h1>'+
- sub('Can Sales promise 100 units? The warehouse has 60 and the plant made 40 more. Follow both the production records and the signed procedure into the graph, then see what the agent can do. Change one condition to test the answer.')+
+ labProjects()+
+ '<h2 class="labWalk">Follow one order from request to approval</h2>'+
+ sub('The warehouse has 60 units and the plant made 40 more. Change one condition to see how the production record and the signed procedure affect what Sales can promise.')+
  '<div class="loopChoices" role="group" aria-label="Change one condition">'+join(labCases.map(([s],i)=>btn('labCase:'+i,s,'chip',i===n)))+'</div>'+
  '<div class="loopVerdict" aria-live="polite"><strong>'+(done?'Sales confirmed the order.':title)+'</strong><p>'+(done?'The simulated application recorded one confirmation. That event returns to the data loop. Dispatch remains a separate fact.':reason)+'</p></div>'+
  '<div class="loopHead">'+over('Select a component to inspect it')+'<span>Quality · Master data · Metadata · Governance</span></div>'+
@@ -3748,13 +3789,24 @@ const execChoices=[
 ['Too few trained staff','Who can run the next shift without the original builder?','I map routine work, specialist knowledge and supplier obligations. We rehearse an incident with the backup team.','Decide what to hire, teach or buy. I build the team plan, support procedures and a handover rehearsal with the service owner.','Incidents resolved independently, recovery time and support coverage.','ideas/platform','See the operating model','stories/pharma','How I built a team'],
 ['Unclear ownership','Who is accountable from request to outcome?','I trace a missed customer commitment with every team involved and locate the points where responsibility changes hands.','Appoint a process owner. I map decisions, systems and escalation rights, then test the revised process with frontline staff.','Commitments met on time, unresolved exceptions and handoff delays.','ideas/enterprise','Set up the operating model','story','Follow one fictional order']
 ]
+const firstMoves=[
+ 'I’d bring the approved policy, its source and its owner into the screen your service team already uses.',
+ 'I’d have Sales enter the order once, pass the details to Finance and dispatch, and send only exceptions to a reviewer.',
+ 'I’d compare the cost of keeping overlapping applications with the cost and disruption of retiring one.',
+ 'I’d put proposals that solve the same problem side by side so you can fund one plan and stop duplicate work.',
+ 'I’d reconcile one disputed figure with Finance and Operations, then give both teams the same definition and source.',
+ 'I’d test one task with a simple rule and an AI assistant, then compare time saved after human review.',
+ 'I’d have a backup team run a recovery exercise to find the gaps in training, staffing and support.',
+ 'I’d trace a missed commitment across teams, agree who owns the outcome and test how exceptions reach that person.'
+]
 function valueAnswer(i){
- const [_,q,observe,deliver,measure,url,link,proof,more]=execChoices[i]
- return '<h3>'+q+'</h3>'+row('I investigate',observe)+row('What you get',deliver)+row('How we measure it',measure)+group(go(url,link+' →','textlink')+go(proof,more+' →','textlink'))
+ const [title,q,observe,deliver,measure,url,link,proof,more]=execChoices[i]
+ return '<div class="answerTag">My approach · '+title+'</div><h3>'+q+'</h3><p class="answerLead">'+firstMoves[i]+'</p>'+
+ '<details data-disclosure="executive-approach"><summary>See the work, measures and examples</summary>'+row('I investigate',observe)+row('What you get',deliver)+row('How we measure it',measure)+group(go(url,link+' →','textlink')+go(proof,more+' →','textlink'))+'</details>'
 }
 function valuePrompt(){
 const i=u.loss??3
-return '<section class="valuePrompt"><h2 id="lossLabel">Where is your organization losing value?</h2><div role="group" aria-labelledby="lossLabel" id="valuePicker">'+join(execChoices.map(([t],j)=>btn('loss:'+j,t,'',i===j)))+'</div></section>'
+return '<section class="valuePrompt"><h2 id="lossLabel">Where is your organization losing value?</h2><div role="group" aria-labelledby="lossLabel" id="valuePicker">'+join(execChoices.map(([t],j)=>'<button type="button" data-a="loss:'+j+'" aria-controls="valueAnswer" aria-pressed="'+(i===j)+'">'+t+'</button>'))+'</div><div id="valueAnswer" aria-live="polite" aria-atomic="true">'+valueAnswer(i)+'</div></section>'
 }
 const contractRoles=[
  ['Founding architect','You need the first working service and the people to own it.','I join your first engineers, evaluate suppliers and build an initial service around one business decision. I hire and coach the team and establish security, support and cost controls.','Your service owner runs the first release and rehearses recovery. The sponsor reviews the working service, staffing plan and cost before expanding.','Which decision still depends on spreadsheets or a single person?','stories/pharma','How I built the platform team'],
@@ -3861,8 +3913,8 @@ function overview(){
 return '<div class="wrap arrival"><div class="arrivalMain founder"><section class="profilePromise">'+over('Forward Deployed Enterprise Architect')+
 '<p class="meaning">I work inside your business, from the first decision to the handover.</p><h1>I help you decide what to build. <em>Then I build it with your team.</em></h1>'+
 sub('In pharmaceuticals, I built one place for company reports, hired an eight-person team and led the group that set priorities.')+
-'<div class="proofline">'+join([['Days → hours','Pharmaceuticals','Time to produce reports','pharma'],['500+','Pharmaceuticals','People given access to reports','pharma'],['24 to 4 hours','Retail','Time to restore the reporting system','retail-recovery']].map(([v,n,k,r])=>go('experience/'+r,'<strong>'+v+'</strong><small>'+k+'</small><span>'+n+'</span>')))+'</div></section>'+
-valuePrompt()+'<div class="profileActions">'+go('ideas','How to hire me →','primary')+contact()+go('story','See one decision worked through →','textlink')+go('record','My experience →','textlink')+'</div><section id="valueAnswer" aria-live="polite">'+valueAnswer(u.loss??3)+'</section>'+
+'<div class="proofline">'+join([['Days → hours','Pharmaceuticals','Time to produce reports','pharma'],['500+','Pharmaceuticals','People given access to reports','pharma'],['24 to 4 hours','Retail','Time to restore the reporting system','retail-recovery']].map(([v,n,k,r])=>go('experience/'+r,'<strong>'+v+'</strong><small>'+k+'</small><span>'+n+'</span>')))+'</div>'+
+'<div class="profileActions">'+go('ideas','How to hire me →','primary')+contact()+go('story','See one decision worked through →','textlink')+go('record','My experience →','textlink')+'</div></section>'+valuePrompt()+
 offeringList()+'</div>'+managerQuote()+'</div>'
 }
 function orderStory(){
@@ -4265,9 +4317,16 @@ if(a.startsWith('timing:')&&['story','lead'].includes(page())){
 if(key==='loss'&&execChoices[n]){
  u.loss=n
  document.querySelectorAll('#valuePicker button').forEach((el,i)=>el.setAttribute('aria-pressed',String(i===n)))
- const answer=$('valueAnswer');answer.innerHTML=valueAnswer(n)
+ const answer=$('valueAnswer'),expanded=answer.querySelector('details').open
+ answer.innerHTML=valueAnswer(n)
+ answer.querySelector('details').open=expanded
  if(location.hash.startsWith('#overview/question/'))history.replaceState(null,'','#overview/question/'+n)
- if(answer.getBoundingClientRect().bottom>innerHeight)answer.scrollIntoView({block:'nearest'})
+ const lead=answer.querySelector('.answerLead')
+ if(lead.getBoundingClientRect().bottom>innerHeight-16||answer.getBoundingClientRect().top<0){
+  const top=answer.getBoundingClientRect().top
+  const bottom=answer.querySelector('summary').getBoundingClientRect().bottom
+  window.scrollBy(0,Math.min(top-16,bottom-innerHeight+16))
+ }
  return
 }
  if(page()==='ideas'&&u.terrain===2&&key==='advisory'&&aiAdvisory[n]){

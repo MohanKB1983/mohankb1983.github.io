@@ -1146,6 +1146,46 @@ a.bizInvite{display:block;border-left:3px solid var(--cyan);padding:11px 16px;ba
 
 .practiceLinks a.primary{font-size:15px;padding:10px 14px;line-height:1.4;white-space:normal}.practiceLinks a{overflow-wrap:anywhere}.practiceLinks{min-width:0}.labSwitch a.here{box-shadow:inset 0 -3px var(--cyan)}
 
+.mf{--pad:clamp(18px,2.3vw,32px);padding-bottom:26px;container-type:inline-size;color:var(--ink)}
+.mf p{font-size:clamp(16px,1.25vw,18px);color:var(--muted);line-height:1.57;margin:0}
+.mf b,.mf strong{color:var(--ink);font-weight:650}
+.mfLead{display:grid;grid-template-columns:1fr 1.08fr;gap:5%;align-items:center;padding:clamp(28px,4vw,54px) 0 32px}
+.mfIntro h1{font-size:clamp(36px,5.6cqw,60px);line-height:1.1;text-wrap:balance;letter-spacing:-.04em;margin:14px 0 20px}
+.mfIntro h1 em{display:inline}
+.mfIntro p+p{margin-top:17px}.mfIntro p b,.mfTest b{color:var(--cyan);display:block;margin-bottom:3px}
+.mfMap{margin:0;background:linear-gradient(140deg,var(--panel),var(--nav));border:var(--rule);border-radius:16px;padding:var(--pad);min-width:0}
+.mfMap figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;color:var(--ink);font-size:14px;font-weight:600}
+.mfMap figcaption span+span{color:var(--mint);display:inline-flex;align-items:center;gap:7px}
+.mfMap figcaption span+span:before{content:'';display:block;background:currentColor;border-radius:50%;height:7px;width:7px}
+.mfFrom,.mfCore{text-align:center;font-size:15px;color:var(--muted)}
+.mfFrom{margin:17px auto 0;border-top:var(--rule);padding:16px 0 4px}
+.mfStem{height:19px;width:1px;background:var(--cyan);margin:0 auto}
+.mfCore{padding:13px 9px;background:#20454e;border:1px solid #508482;border-radius:9px;color:var(--ink)}
+.mfCore b{display:block;font-size:19px;color:#95d9d2}
+.mfFork{position:relative;height:18px;border:1px solid var(--cyan);border-bottom:0;border-radius:6px 6px 0 0;margin:16px auto 0;width:calc(50% + 7px)}
+.mfFork:before{content:'';position:absolute;bottom:100%;left:50%;height:17px;width:1px;background:var(--cyan)}
+.mfPair,.mfStages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 5%}
+.mfPair b{display:block;font-size:18px;margin:0 0 6px}
+.mfEnds{gap:14px}.mfEnds>div{padding:13px;background:var(--night);border-radius:8px}
+.mfEnds p{font-size:15px;line-height:1.45}.mfEnds b{font-size:16px;margin:4px 0}
+.mfEnds small,.mfVerdict small{color:var(--amber);font-size:14px;font-weight:650}
+.mf h2{font-size:clamp(24px,3.1cqw,34px);margin:9px 0 14px;text-wrap:balance}
+.mfChoice{display:grid;grid-template-columns:1fr 2fr;gap:5%;padding:24px 0;border-top:var(--rule)}
+.mfChoice h2{margin:0}
+.mfDetail{margin:0 0 28px;border-block:var(--rule)}
+.mfDetail summary{font-size:17px;font-weight:600;color:var(--cyan);padding:16px 2px;cursor:pointer}
+.mfStages{counter-reset:step;padding:8px 0 27px}
+.mfStages h3{font-size:19px;counter-increment:step}
+.mfStages h3:before{content:'0' counter(step);margin-right:10px;color:var(--cyan);font-size:15px}
+.mfDemo{background:var(--panel);padding:var(--pad);border:var(--rule);border-radius:var(--edge)}
+.mfOptions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.mfOptions button[aria-pressed=true]{border-color:var(--cyan)}
+.mfVerdict{padding:16px 0;border-top:var(--rule)}.mfVerdict strong{display:block;font-size:clamp(21px,2.6cqw,27px)}
+.mfRole{margin:36px 0 0}.mfRole h2{margin-bottom:22px}.mfRole .mfTest{border-left:3px solid var(--cyan);padding:2px 0 2px 18px;margin:24px 0}
+@container (max-width:780px){.mfLead,.mfChoice{grid-template-columns:1fr;gap:22px}.mfLead{padding:24px 0}.mfChoice{gap:8px}.mfIntro h1{font-size:clamp(34px,7cqw,44px)}}
+@container (max-width:570px){.mfPair:not(.mfEnds),.mfStages{grid-template-columns:1fr;gap:18px}.mfOptions button{padding:9px 12px;flex:auto}.mfOptions{gap:7px}.mfMap{padding:15px}}
+@container (max-width:375px){.mfEnds{grid-template-columns:1fr;gap:9px}.mfFork{height:16px;width:1px;border:0;background:var(--cyan);margin:0 auto}.mfFork:before{display:none}.mfEnds small{margin-right:8px}.mfEnds b{display:inline}.mfEnds p{margin-top:5px}.mfOptions{display:grid;grid-template-columns:1fr 1fr}.mfOptions button{font-size:14px;padding:8px 3px}.mfOptions button:first-child{grid-column:1/-1}}
+
 </style></head>
 <body><a href="#content" class="skip">Skip to content</a>
 <header><div class="wrap top"><a href="#overview" class="brand"><i><b>M</b></i><span>Mohan Kumar Boregowda<small>Forward Deployed Enterprise Architect</small></span></a><nav id="mainChoice" aria-label="Portfolio"></nav><a class="textlink headerContact" href="https://www.linkedin.com/in/mohan1983/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></header>
@@ -2761,15 +2801,15 @@ const work=[
   detail:[['Set the direction','I worked with the CIO and business directors on the data strategy and a multi-year roadmap. I negotiated technology contracts and planned the move to shared services.'],['Put the platform to work','I designed data products for continuous process validation and customer master data. My integration work spanned SAP, laboratory and manufacturing systems, Salesforce, Workday and legacy applications.'],['Give the team ownership','I hired and coached our team, set up ticket management and defined who could approve access. I introduced cost reporting and chargeback so teams could see what they used and what it cost.']],
   deliver:'An operating model, named product owners and a baseline for adoption, service cost and reporting time.',studio:10,
   bridge:'I started the enterprise data platform, hired the eight-person team and led user acceptance testing. In the wider program, 500+ people gained access to self-service analytics.'},
- {id:'manufacturing',name:'Manufacturing',theme:'Govern AI and migration',sector:'Manufacturing',role:'Enterprise Architect',years:'From 2025',
-  head:'What can we reuse <em>after a migration?</em>',
-  story:'I used a systems migration to develop reusable mapping and reconciliation tools. I worked with Infrastructure, Security and DevOps and set up the Architecture Review Board.',
-  question:'How do we use AI in a migration we still have to reconcile?',
-  metric:'Built',unit:'Mapping templates and migration agents',caption:'Manufacturing · What I built',stats:[['Mapping','Reusable templates'],['Review board','Decisions and ownership']],
-  brief:'Bring me in when engineering can automate a task, but the business still needs to know who owns the decision and how to check the result.',
-  detail:[['Define the investment','I developed the enterprise platform strategy and roadmap for shared data and AI services. I evaluated cloud and AI platforms for business fit, cost, access, security and scale.'],['What I built','I modeled a knowledge graph and built agents using governed tool access through the Model Context Protocol. I built these tools for mapping, quality checks and reconciliation. To assess their value, I would compare reviewer time and unresolved differences.'],['Keep decisions visible','I established and led the Architecture Review Board and its decision records. I presented to the Steering Committee and reported to the CIO and executive leadership.']],
-  deliver:'A shortlist of appropriate uses for AI, one working example, controls for human review and a reconciliation plan before expansion.',studio:6,
-  bridge:'I built agents for migration mapping, quality and reconciliation. I also established the Architecture Review Board and its decision records.'},
+ {id:'manufacturing',name:'Manufacturing',theme:'One platform, two uses',sector:'Manufacturing',role:'Enterprise Architect',years:'From 2025',
+  head:'A migration that also <em>powers reporting and AI.</em>',
+  story:'I designed a shared data platform for a manufacturer replacing a business system. The records checked for migration also support reports, AI agents and application services.',
+  question:'How did I turn a project into a shared service?',
+  metric:'2',unit:'workflows in production',caption:'Both use the same checked records and business definitions.',stats:[['Analytics','Reports and AI agents'],['Migration','Validation and loading'] ],
+  brief:'Bring me in when separate teams are paying to clean and match the same data, or when a new system and an existing report disagree.',
+  detail:[['Enterprise architecture','I defined the platform strategy and evaluated cost, fit, access and scale with the technology teams. I established the Architecture Review Board and presented risks and decisions to the CIO and steering committee.'],['Hands-on delivery','I combined older and newer business records with analytical data, automated quality checks and built reusable mappings. I modeled the relationships between business terms and the records behind them.'],['Controlled migration','I mirrored the target structure for validation before loading. I built agents with controlled access to mapping, quality and reconciliation tools and worked alongside security, infrastructure and delivery teams.']],
+  deliver:'I can help your team identify which records to share, test a mapping against the receiving system and agree on the access and approval rules before rollout.',studio:6,
+  bridge:'I designed a manufacturing platform that supports both migration and analytics in production. I built a knowledge graph and tools for mapping, quality checks and reconciliation.'},
  {id:'retail-migration',name:'Retail migration',theme:'Five-month engagement',sector:'Retail · consulting engagement',role:'Senior Solution Architect',years:'2019',
   head:'Five months. <em>One retail migration.</em>',
   story:'As a consultant, I led a retailer’s data warehouse migration from Netezza to Snowflake on AWS. I worked with 25+ internal and external engineers and built integrations with the team.',
@@ -2809,7 +2849,7 @@ function figure(i){
  const chart=i===0?'<div class="teamPlot" aria-hidden="true">'+join(Array.from({length:8},(_,j)=>'<i class="'+(j?'':'origin')+'"></i>'))+'</div>':
  i===1?'':
  '<div class="intervals">'+join((i===3?[['Before','24 h',100],['After','4 h',100/6]]:[['Before','100',100],['After',i===2?'80':'70',i===2?80:70]]).map(([a,b,v])=>'<div><span>'+a+'<b>'+b+'</b></span><div><i style="width:'+v+'%"></i></div></div>'))+(i===3?'':'<small>Time index · before = 100</small>')+'</div>'
- return '<figure class="proofFig"><figcaption>'+over(i===1?'Operating context':'Reported result')+'<span>'+x.name+'</span></figcaption><div class="proofPlot"><div><strong class="'+(i===3?'long':'')+'">'+x.metric+'</strong><b>'+x.unit+'</b></div>'+chart+'</div><p>'+x.caption+'</p><div class="proofStats">'+join(x.stats.map(([num,lab])=>'<div><b>'+num+'</b><small>'+lab+'</small></div>'))+'</div></figure>'
+ return '<figure class="proofFig"><figcaption>'+over(i===1?'Delivered':'Reported result')+'<span>'+x.name+'</span></figcaption><div class="proofPlot"><div><strong class="'+(i===3?'long':'')+'">'+x.metric+'</strong><b>'+x.unit+'</b></div>'+chart+'</div><p>'+x.caption+'</p><div class="proofStats">'+join(x.stats.map(([num,lab])=>'<div><b>'+num+'</b><small>'+lab+'</small></div>'))+'</div></figure>'
 }
 const locationSafeStack=()=>typeof location!=='undefined'&&location.hash==='#experience/stack'
 function pharmaRecord(){
@@ -2827,10 +2867,10 @@ function experience(){
  const i=u.work,x=work[i]
  return '<div class="wrap career">'+go('record','← Career timeline','textlink')+over('Track record &nbsp; / &nbsp; Choose an industry and business challenge')+'<nav aria-label="Career examples" class="worknav">'+join(work.map((w,j)=>caseLink(j,'<b>'+w.name+'</b><small>'+w.theme+'</small>',j===i?'picked':'')))+'</nav>'+
  group(go('experience/stack','Technology and architecture reviews →','textlink')+leg(0,'End-to-end business case →'))+'<div class="opening"><div class="voice">'+over(x.sector+' &nbsp; / &nbsp; '+x.years)+'<h1>'+x.head+'</h1>'+sub(x.story)+
- '<div class="mandate">'+x.brief+'</div>'+group(go('ideas','See how I engage →','primary')+(i<3?storyLink(i,'Read the decision story →'):go('fdea','Working with engineers →','textlink')))+'</div>'+figure(i)+'</div>'+(i===0?managerQuote():'')+
- (i===0?pharmaRecord():businessInvite(x.id))+'<section class="workstory">'+over('My role &nbsp; / &nbsp; '+x.name+' &nbsp; / &nbsp; '+x.role)+'<h2>'+x.question+'</h2><div class="tasks">'+join(x.detail.map(([a,b],k)=>'<article>'+over('0'+(k+1))+'<h3>'+a+'</h3><p>'+b+'</p></article>'))+'</div>'+
+ '<div class="mandate">'+x.brief+'</div>'+group(i===1?storyLink(1,'See the two production workflows →','primary'):go('ideas','See how I engage →','primary')+(i<3?storyLink(i,'Read the decision story →'):go('fdea','Working with engineers →','textlink')))+'</div>'+figure(i)+'</div>'+(i===0?managerQuote():'')+
+ (i===0?pharmaRecord():i===1?'':businessInvite(x.id))+'<section class="workstory">'+over('My role &nbsp; / &nbsp; '+x.name+' &nbsp; / &nbsp; '+x.role)+'<h2>'+x.question+'</h2><div class="tasks">'+join(x.detail.map(([a,b],k)=>'<article>'+over('0'+(k+1))+'<h3>'+a+'</h3><p>'+b+'</p></article>'))+'</div>'+
  '</section>'+
- '<section class="invitation"><div>'+over('How I can help')+'<h2>If you face a similar decision</h2>'+sub(x.deliver)+group(jump(x.studio,'Explore a fictional example →')+go('fdea','See how I lead delivery →','textlink'))+'</div><div>'+over('Next step')+'<h3>Which decision needs an owner?</h3>'+go('lead','See a sample decision memo →','textlink')+'</div></section>'+
+ '<section class="invitation"><div>'+over('How I can help')+'<h2>If you face a similar decision</h2>'+sub(x.deliver)+group((i===1?businessInvite(x.id):'')+jump(x.studio,'Explore a fictional example →')+go('fdea','See how I lead delivery →','textlink'))+'</div><div>'+over('Next step')+'<h3>Which decision needs an owner?</h3>'+go('lead','See a sample decision memo →','textlink')+'</div></section>'+
  '<section class="further">'+(i===0?'<h3>Earlier work and teaching</h3>'+sub('In banking, I led eight people on a reporting migration and later led a 15-person testing team on a separate assignment. I trained 1,000+ people on Teradata.'):'')+group(caseLink((i+1)%work.length,'Next · '+work[(i+1)%work.length].name+' →'))+'</section>'+(i===0?'<details class="depth"><summary>Earlier career and leadership roles</summary>'+foundations()+'</details>':'')+'</div>'
 }
 const priorForStudio=[
@@ -2856,16 +2896,16 @@ const decisions=[
   steps:[['Architecture','I set the data strategy and roadmap, connecting enterprise systems including SAP and Salesforce with laboratory, quality and manufacturing systems.'],['Accountability','I defined who was responsible, who approved decisions and who needed to be consulted. I led architecture reviews with the enterprise technology architect under the CIO’s chairmanship.'],['Adoption','I led user acceptance testing and put self-service analytics in place. We could judge the service by how people used it and how quickly they could get an answer.']],
   end:'What changed for the business',facts:[['Days → hours','Reporting turnaround'],['500+','Wider program · analytics access'],['8 people','Enterprise data platform team']],
   takeaway:'Before funding the next platform, I’d ask a business owner to name the first decision it should improve and the person responsible when the data is wrong.'},
- {heading:'What should a migration <em>leave behind?</em>',
-  premise:'During an enterprise migration, I had to decide which parts of the work the next team could reuse. Each new source would need mapping, quality checks and reconciliation.',
-  call:'I made migration work part of a wider data and AI platform roadmap.',
-  context:'I shaped the enterprise architecture for shared data and AI services. I worked with Infrastructure, Security and DevOps to automate mapping, quality checks and reconciliation. I also established the Architecture Review Board and its decision records.',
-  diagram:[['Mapping','Reusable templates'],['Quality','Automated checks'],['Reconciliation','Compare source and target']],
-  trade:'A one-off conversion can get a team to its next deadline. Reusable mappings and controls take design work up front. My test is whether the next source can use them and whether the team can still explain the result.',
-  example:'Take a source field that needs a new name in the destination system. A mapping defines where it goes. Quality checks establish what can move. Reconciliation asks whether the target contains what the source supplied. I built migration agents with controlled access to these tools. My acceptance question is whether the team can trace a changed value back to its source and resolve discrepancies.',
-  steps:[['Reusable work','I automated source-to-target mapping templates and used them to drive data processing. I also worked on ingestion, data quality and shared business definitions.'],['Agent boundaries','I modeled a knowledge graph and built migration agents using the Model Context Protocol. Infrastructure, Security and DevOps were part of delivery.'],['Executive oversight','I established architecture assessments and decision records and presented to the Steering Committee. I evaluated cloud and AI platforms for fit, security, scale and cost.']],
-  end:'What I put in place',facts:[['Templates','Automated source-to-target mappings'],['Agents','Governed tools for migration work'],['Review board','Standards, assessments and recorded decisions']],
-  takeaway:'Before expanding automation, I’d ask the team to show one mapping from source to target, explain a discrepancy and identify who can approve the correction.'},
+ {call:'I designed one shared data platform for migration, analytics and AI. Both workflows are in production.'},
+
+
+
+
+
+
+
+
+
  {heading:'Five months to migrate. <em>How do two teams decide?</em>',
   premise:'A retailer had five months to move its reporting data to a new system. I led the design with 25+ engineers from the retailer and its partners. We needed a way to resolve disagreements before they delayed the move.',
   call:'I brought the client and delivery partner into one architecture review every two weeks.',
@@ -2883,10 +2923,60 @@ function managerQuote(){
  '</div>'+
  '<figcaption><b>Medhanie Tekeste</b><span>Former Chief Information Officer</span><time datetime="2024-07-14">14 July 2024</time><a class="textlink" href="https://www.linkedin.com/in/mohan1983/details/recommendations/" target="_blank" rel="noopener noreferrer">View recommendations on LinkedIn (sign-in may be required) ↗</a></figcaption></figure>'
 }
+const partExamples=[
+ ['No conversion confirmed','240 seals or 20 boxes?','Show both source quantities with their units. The assistant should ask for the pack size before comparing them.','Hold this record. A matching part number alone cannot validate the quantity.'],
+ ['12 seals per box','240 seals in both systems','The report and assistant can explain that 20 boxes × 12 seals matches the original 240.','The quantity check passes. The migration team can review the record for loading and compare it again after the load.'],
+ ['10 seals per box','The records differ by 40 seals','20 boxes × 10 seals gives 200, while the original record shows 240. The assistant can flag the difference. The figures alone cannot tell us whether stock is missing.','Hold this record. Ask the inventory owner to check the pack size and the box count before accepting a correction.']
+]
+function partAnswer(i){
+ const [status,headline,report,load]=partExamples[i]
+ return '<div class="mfVerdict"><small>'+status+'</small><strong>'+headline+'</strong></div><div class="mfPair"><div><b>Report and assistant</b><p>'+report+'</p></div><div><b>Migration team</b><p>'+load+'</p></div></div>'
+}
+function plantDecision(){
+ return `<article class="mf">
+ <div class="mfLead">
+ <div class="mfIntro">
+ <div class="over">Manufacturing &nbsp; / &nbsp; Enterprise Architect</div>
+ <h1>What stays useful <em>after a migration?</em></h1>
+ <p>A manufacturer needed to move records into a new business system. If the migration and reporting teams defined quantities differently, the new system could disagree with the reports executives rely on.</p>
+ <p><b>My decision</b> I designed a shared platform so the migration team, reporting teams and AI agents could use the same checked records. Both workflows now run in production.</p>
+ </div>
+ <figure class="mfMap" aria-label="How the shared data supports two production workflows">
+ <figcaption><span>Shared data platform</span><span>In production</span></figcaption>
+ <div class="mfFrom">Legacy systems, new applications and analytics</div>
+ <div class="mfStem" aria-hidden="true"></div>
+ <div class="mfCore"><b>One trusted record</b><span>Quality checks, common definitions and master data</span></div>
+ <div class="mfFork" aria-hidden="true"></div>
+ <div class="mfPair mfEnds"><div><small>01</small><b>Analytics &amp; AI</b><p>Reports and agents use the same meanings.</p></div><div><small>02</small><b>Migration</b><p>Validate records against a model of the new system before loading.</p></div></div>
+ </figure></div>
+ <div class="mfChoice"><h2>The investment trade-off</h2><p>A one-time conversion would have required less coordination up front. Agreeing on definitions across teams took more work, but it left the business with quality checks and master data it can reuse when the next application comes along.</p></div>
+ <details class="mfDetail"><summary>Explore the architecture from source to use</summary>
+ <div class="mfStages">
+ <section><h3>Keep the source record</h3><p>I brought together data from legacy and modern transaction systems (OLTP) and analytical systems (OLAP). I automated quality checks as raw records arrive in the Bronze layer.</p></section>
+ <section><h3>Agree on a common meaning</h3><p>Reusable mappings translate source fields into a common data model in Silver. Gold provides the master records and reference values shared by the two workflows and available to microservices.</p></section>
+ <section><h3>Make the records understandable</h3><p>I built a knowledge graph that connects business concepts and their relationships. This gives reports and AI agents the same definitions when interpreting a record.</p></section>
+ <section><h3>Verify the move</h3><p>I mirrored the destination structure in a simulation layer so the team could map and validate records before loading. Reconciliation tools compare the source and destination to identify differences.</p></section>
+ </div></details>
+ <section class="mfDemo" aria-labelledby="partTitle">
+ <div class="over">Try an example &nbsp; / &nbsp; Fictional scenario</div>
+ <h2 id="partTitle">Do 20 boxes account for 240 seals?</h2>
+ <p>One system counts individual seals. The other counts boxes. Change the pack size to see how one business rule affects both teams.</p>
+ <div class="mfOptions" role="group" aria-label="Seals in each box">${['Unknown','12 per box','10 per box'].map((v,i)=>'<button type="button" data-a="partCheck:'+i+'" aria-controls="partAnswer" aria-pressed="'+(i===0)+'">'+v+'</button>').join('')}</div>
+ <div id="partAnswer" aria-live="polite" aria-atomic="true">${partAnswer(0)}</div>
+ </section>
+ <section class="mfRole"><div class="over">My role &nbsp; / &nbsp; Delivery and oversight</div>
+ <h2>Who can act on a discrepancy?</h2>
+ <div class="mfPair"><div><b>What I built</b><p>I developed migration agents with controlled access to tools for mapping, quality checks and reconciliation. I worked with security, infrastructure and delivery teams on the integration.</p></div>
+ <div><b>What I led</b><p>I established the Architecture Review Board and recorded its decisions. I brought access choices and integration risks to the CIO and steering committee.</p></div></div>
+ <p class="mfTest"><b>What I would ask before expanding</b> Can the team trace a disputed value, identify who can approve a change and continue working if the assistant is unavailable? I would track unresolved differences and time spent on manual review before funding the next rollout.</p>
+ <div class="group">${go('ideas/ai','Where would AI help your team? →','primary')}${go('stories/enterprise','How I lead architecture reviews →','textlink')}${go('experience/manufacturing','My manufacturing role →','textlink')}</div></section>
+ </article>`
+}
+
 function stories(){
 if(location.hash==='#stories/enterprise')return enterpriseProof()
  const j=u.story,x=work[j],s=decisions[j]
- return '<div class="wrap narratives"><nav class="storyChoose" aria-label="Transformation decisions">'+storyLink(0,'01 &nbsp; Pharmaceuticals',j===0?'picked':'')+storyLink(1,'02 &nbsp; Manufacturing',j===1?'picked':'')+storyLink(2,'03 &nbsp; Retail migration',j===2?'picked':'')+'</nav>'+
+ return '<div class="wrap narratives"><nav class="storyChoose" aria-label="Transformation decisions">'+storyLink(0,'01 &nbsp; Pharmaceuticals',j===0?'picked':'')+storyLink(1,'02 &nbsp; Manufacturing',j===1?'picked':'')+storyLink(2,'03 &nbsp; Retail migration',j===2?'picked':'')+'</nav>'+(j===1?plantDecision():
  '<article><div class="storyLead"><div>'+over('Transformation decision &nbsp; / &nbsp; '+x.name)+'<h1>'+s.heading+'</h1>'+sub(s.premise)+'</div>'+
  '<section class="myCall">'+over('My decision')+'<h2>'+s.call+'</h2><p>'+s.context+'</p></section></div>'+
  '<div class="pathway">'+join(s.diagram.map(([a,b],i)=>'<div>'+over('0'+(i+1))+'<b>'+a+'</b><small>'+b+'</small></div>'))+'</div>'+
@@ -2894,7 +2984,7 @@ if(location.hash==='#stories/enterprise')return enterpriseProof()
  '<section class="actionsReview">'+over('What I led &nbsp; / &nbsp; '+x.role)+'<div class="tasks">'+join(s.steps.map(([t,d])=>'<article><h3>'+t+'</h3><p>'+d+'</p></article>'))+'</div></section>'+
  '<section class="findings">'+over(s.end)+'<div>'+join(s.facts.map(([a,b])=>'<div><b>'+a+'</b><span>'+b+'</span></div>'))+'</div>'+
 (j===2?'<p>The processing result reflects the team’s work.</p>':j?go('stories/enterprise','How I led architecture reviews →','textlink'):'<p>Several teams contributed to these program results.</p>')+'</section>'+
- businessInvite(x.id)+(j?'':managerQuote())+'<section class="storyEnd">'+over('The question I would bring to your team')+'<h2>'+s.takeaway+'</h2>'+group(go('assess','How I assess the environment →','primary')+storyLink((j+1)%3,'Next story · '+work[(j+1)%3].name+' →')+caseLink(j,'My role on this engagement →'))+'</section></article></div>'
+ businessInvite(x.id)+(j?'':managerQuote())+'<section class="storyEnd">'+over('The question I would bring to your team')+'<h2>'+s.takeaway+'</h2>'+group(go('assess','How I assess the environment →','primary')+storyLink((j+1)%3,'Next story · '+work[(j+1)%3].name+' →')+caseLink(j,'My role on this engagement →'))+'</section></article>')+'</div>'
 }
 
 
@@ -3036,7 +3126,7 @@ const upgrades=[
 ]
 const mandates=[
  {name:'Migration',id:2,problem:'The deadline is fixed. Who settles the technical decisions?',build:'I built the Talend integrations and connected MicroStrategy reporting to the new warehouse.',lead:'I led the migration architecture with 25+ engineers and brought client and partner teams together for reviews every two weeks.',outcome:'Five months · Data processing time fell 20%',test:'Can the client reconcile the first workload and decide whether to switch over?',next:'Read the retail migration decision'},
- {name:'AI in existing apps',id:1,problem:'The model suggests a change. Who can approve it?',build:'I built agents for data mapping, data quality and reconciliation with controlled access to tools.',lead:'I worked with Security, Infrastructure and DevOps, established the Architecture Review Board and presented decisions to the steering committee.',outcome:'Built migration tools · Established review board',test:'Can the operator trace a suggested mapping to its source, correct it and run the workflow without the assistant?',next:'Read the AI governance decision'},
+ {name:'AI in existing apps',id:1,problem:'The model suggests a change. Who can approve it?',build:'I built agents for data mapping, data quality and reconciliation with controlled access to tools.',lead:'I worked with Security, Infrastructure and DevOps, established the Architecture Review Board and presented decisions to the steering committee.',outcome:'Migration and analytics in production',test:'Can the operator trace a suggested mapping to its source, correct it and run the workflow without the assistant?',next:'See the migration decision'},
  {name:'Build a platform',id:0,problem:'How do you build a platform the business can run?',build:'I designed data products for customer master data and continuous process validation.',lead:'I started alone and grew the team to eight. I led user acceptance and the analytics steering committee.',outcome:'Eight-person team · Reporting went from days to hours',test:'Can a business owner settle a disputed definition and get a corrected report without depending on the project team?',next:'Read the platform decision'}
 ]
 const ownershipTrail=[
@@ -3629,7 +3719,7 @@ return '<article class="engageView buyerAI"><div class="engageTop">'+over('AI st
  '<div class="routeDecision" aria-live="polite"><h3>'+m[1]+'</h3><p>'+m[2]+'</p></div></div></details>'+
  aiCostPanel()+
  '<details class="adviceExample" id="customerHandover"><summary>How I hand the service over to your team</summary><div>'+operatingModel(2,0)+'</div></details>'+
-'<section class="aiCareer">'+over('My work · Manufacturing')+'<p>During a migration, I built reusable mappings, a knowledge graph and agents with controlled tool access. I worked with Infrastructure, Security and DevOps on quality checks and reconciliation. I also set up the Architecture Review Board to record decisions.</p>'+go('stories/manufacturing','Read the migration decision →','textlink')+'</section>'+
+'<section class="aiCareer">'+over('My work · Manufacturing')+'<p>A manufacturer needed to check data for a system migration. I designed the platform so the same records could support analytics and AI. Both workflows are in production. I also built agents with controlled access to migration tools.</p>'+go('stories/manufacturing','See how the two workflows connect →','textlink')+'</section>'+
  '<div class="engageFoot">'+go('assess/ai','How I assess readiness →','primary')+go('lab','Explore the Innovation Lab →','textlink')+'</div></article>'
 }
 
@@ -3955,7 +4045,7 @@ go('story','Try the fictional order decision →','textlink'))+'</div>'+
  fold('examples','Where I’ve built platforms',
  story('Gaming · Establishing the platform','I set up the Teradata platform, took responsibility for operations and later led the move to AWS and Snowflake.','experience/gaming')+
  story('Pharmaceuticals · Growing beyond the first build','We connected business, laboratory and plant systems. I introduced ticket management and led user acceptance. In the wider program, 500+ people gained access to self-service analytics.','experience/pharma')+
- story('Manufacturing · Expanding the scope of a migration','I’m taking a Dynamics migration into a broader data and AI platform on Microsoft Fabric. I built a knowledge graph and agents that help automate mapping, data quality checks and reconciliation.','experience/manufacturing'))+
+  story('Manufacturing · Two workflows in production','I designed a common data platform so a system migration and a reporting team could use the same checked records. I built a knowledge graph for analytics and AI, and a model of the destination for migration checks.','stories/manufacturing'))+
  fold('methods','How I connect data, knowledge and AI',
  story('From records to decisions','I connect structured records and unstructured documents in a knowledge graph. Agents use approved tools through a governed Model Context Protocol (MCP) layer. The business application retains authority over the action. Its outcome becomes evidence for the next decision.')+
  story('Engineering and automation','I automate recurring work such as source mapping, quality checks, refreshes, deployments, backups and workload management. I review usage and cost with owners to find resources we can resize or retire.')+
@@ -3992,7 +4082,8 @@ const toolAreas=[
  ['Hands-on','I built a Teradata recovery framework, delivered Tableau dashboards and connected reporting to a new warehouse.']], 'stories/retail-migration','Read the migration decision'],
  ['engineering','Data engineering and lakehouse','Azure · Medallion · Talend · Source-to-target mapping',[
  ['Designed','I designed data pipelines for continuous process validation and customer master data. The layers preserve source records, reconcile differences and publish shared data products.'],
- ['Led','In pharmaceuticals we moved from separate data marts to a shared hub and later an Azure lakehouse.']], 'stories/pharma','See who owned the shared data'],
+  ['In production','I combined legacy and modern transaction data with analytical records. I automated quality checks at intake and built a common model for analytics and migration.'],
+ ['Led','In pharmaceuticals we moved from separate data marts to a shared hub and later an Azure lakehouse.']], 'stories/manufacturing','Follow the shared data'],
  ['quality','Data quality and governance','Master data · Catalogs · Lineage · Privacy',[
  ['Hands-on','I designed the Customer Master data product for operational and reporting uses.'],
  ['Led','I established routines for data ownership, access reviews and issue handling.']], 'experience/pharma','See the ownership decision'],
@@ -4001,8 +4092,8 @@ const toolAreas=[
  ['My approach','Check identity and permissions from application to data, limit each action, and record who approved it.']], 'modernize/manufacturing','Explore a secure modernization example'],
  ['graph','Knowledge graphs and semantics','Ontology · Microsoft Fabric IQ · Neptune · Neo4j · Fluree',[
  ['Built','I modeled migration knowledge and linked structured records with documents in a knowledge graph.'],
- ['Evaluated','I evaluated Microsoft Fabric graph capabilities.'],
- ['Personal study','I study Amazon Neptune, Neo4j and Fluree and experiment with graph-based retrieval.']], 'graph','Explore my personal graph example'],
+  ['In production','A knowledge graph connects shared master data to the definitions used by reports and AI agents.'],
+ ['Personal study','I study Amazon Neptune, Neo4j and Fluree and experiment with graph-based retrieval.']], 'stories/manufacturing','See the production architecture'],
  ['ai','AI, language models and agents','MCP · Azure AI Foundry · Local models · GraphRAG',[
  ['Built','I built agents for migration work with controlled tool access through the Model Context Protocol (MCP).'],
  ['Evaluated','I evaluated Azure AI Foundry for enterprise use.'],
@@ -4055,7 +4146,7 @@ function profileView(){
  professionalSkills(),technicalSkills(),
  '<article id="record" class="part">'+careerCV()+'</article>',
  '<article class="part" id="competencies">'+over('Competencies')+'<h2>Leadership decisions from my career</h2>'+
- '<div class="paths">'+join([['stories/enterprise','Define ownership across departments','Which decisions should teams share, and which should stay local?'],['stories/pharma','Build a platform team','Who will own each data product, support it and measure adoption?'],['stories/retail-migration','Lead a migration','What evidence should the business require before switching systems?'],['stories/manufacturing','Govern automation','Which migration checks can a tool perform, and who accepts the result?'],['experience/retail-recovery','Own recovery','How quickly can a team bring business reporting back after an interruption?']].map(([r,k,v])=>go(r,'<b>'+k+' →</b><span>'+v+'</span>')))+'</div></article>',
+ '<div class="paths">'+join([['stories/enterprise','Define ownership across departments','Which decisions should teams share, and which should stay local?'],['stories/pharma','Build a platform team','Who will own each data product, support it and measure adoption?'],['stories/retail-migration','Lead a migration','What evidence should the business require before switching systems?'],['stories/manufacturing','Reuse a migration investment','Could the checks for a new system also serve reporting and AI?'],['experience/retail-recovery','Own recovery','How quickly can a team bring business reporting back after an interruption?']].map(([r,k,v])=>go(r,'<b>'+k+' →</b><span>'+v+'</span>')))+'</div></article>',
  '<article class="part" id="education">'+over('Education')+'<h2>Education and professional learning</h2>'+
  row('2010–2012','MS, Computer Science · Manipal Institute of Technology')+row('2000–2003','Bachelor of Science · Mysore University')+row('Professional learning','Microsoft Certified: Azure Fundamentals, AWS Cloud Practitioner Essentials and Data Engineering with Google Cloud Specialization')+group(go('ideas','See how I engage →','primary'))+'</article>']
  if(!compact)return all.join('')
@@ -4085,7 +4176,7 @@ const firstMoves=[
 ]
 const evidencePaths=[
  ['graph','Personal experiment · Find the right procedure and check the source'],
- ['stories/manufacturing','Manufacturing · How I matched old and new records'],
+ ['stories/manufacturing','Manufacturing · One set of checks for two workflows'],
  ['experience/pharma','Pharmaceuticals · How I made platform costs visible to teams'],
  ['stories/enterprise','Enterprise architecture · How I set priorities with business leaders'],
  ['experience/pharma','Pharmaceuticals · From days to hours for reporting'],
@@ -4243,9 +4334,9 @@ async function copyIntroduction(){
 function overview(){
 return '<div class="wrap arrival"><div class="arrivalMain founder"><section class="profilePromise">'+over('How I help')+
 '<p class="meaning">Enterprise architecture · Data and AI platforms</p><h1>I help you decide what to build. <em>Then I build it with your team.</em></h1>'+
-sub('In pharmaceuticals, I started the enterprise data platform on my own. I hired the eight-person team and set up how we supported the business.')+
+sub('In manufacturing, I built one platform for migration, reporting and AI. In pharmaceuticals, I started the data platform as a team of one and hired the eight-person team.')+
 '<div class="proofline">'+join([['Days → hours','Pharma · Team result','Reporting turnaround','pharma'],['500+','Pharma · Wider program','People with analytics access','pharma'],['24 to 4 hours','Retail · Team result','Reporting system recovery','retail-recovery']].map(([v,n,k,r])=>go('experience/'+r,'<strong>'+v+'</strong><small>'+k+'</small><span>'+n+'</span>')))+'</div>'+
-'<div class="profileActions">'+go('experience/pharma','See the platform I built →','primary')+go('ideas','Build or modernize with me →','textlink')+go('ideas/ai','Where would AI pay off? →','textlink')+contact().replace('class="primary"','class="textlink"')+'</div></section>'+valuePrompt()+
+'<div class="profileActions">'+go('stories/manufacturing','See the manufacturing decision →','primary')+go('ideas','Build or modernize with me →','textlink')+go('ideas/ai','Where would AI pay off? →','textlink')+contact().replace('class="primary"','class="textlink"')+'</div></section>'+valuePrompt()+
 '<section class="caseBridge"><div>'+over('Northstar · Fictional manufacturing case')+'<h2>63 late orders. Where would you start?</h2><p>Across 346 orders in 12 weeks, late shipments cost three plants $60,180. Follow one $780 delay and decide whether to change the schedule, fix a message or buy software.</p></div><a class="primary" href="enterprise.html">Try the decision →</a></section></div>'+managerQuote()+'</div>'
 }
 function orderStory(){
@@ -4531,7 +4622,7 @@ const industryNotes=[
  'How I built data pipelines for airline reporting.'
 ]
 const careerWins=[
- 'Set the direction for data and AI and built tools to catch errors during a system change.',
+  'Put migration and analytics on a shared data platform.',
  'Reporting went from days to hours. I grew the team from one to eight.',
  'Data processing time fell 20% during a five-month migration.',
  'The team needed 25% less time to put software changes into use.',
@@ -4543,7 +4634,7 @@ const careerWins=[
 ]
 function careerCV(){
  const history=[
- ['2025 – Present','Manufacturing','Enterprise Architect','How do we know the new system has the right records?','I built tools that pair old records with their new equivalents and flag differences for review. I also set up the architecture review board and shaped the company’s data and AI plans.','manufacturing'],
+  ['2025 – Present','Manufacturing','Enterprise Architect','What should a migration leave behind?','I designed one platform for two production workflows. The migration team validates records against a model of the new system. Reports and AI agents use the same checked records. I also established the Architecture Review Board.','manufacturing'],
  ['2019 – 2025','Pharmaceuticals & life sciences','Enterprise Data Architect','Who owns the information when departments share it?','I brought business, laboratory and production information together. I hired the team, set up support and gave business leaders a say in priorities. In the wider program, 500+ people gained access to self-service analytics.','pharma'],
  ['2019 · 5 months','Retail · Cloud migration','Senior Solution Architect','Can the reporting team switch systems on time?','I led the design with 25+ engineers from the retailer and its partners. I built connections to bring data into the new system and linked it to the reports people used. Data processing time fell 20%.','retail-migration'],
  ['2015 – 2019','Gaming & entertainment','BI Specialist and Platform Owner','Making releases repeatable','I led a cloud migration and automated releases. Deployment time fell 25%.','gaming'],
@@ -4557,7 +4648,7 @@ function careerCV(){
  '<div class="careerHeading"><h2>Career timeline</h2><label for="sectorPicker">Explore by industry <select id="sectorPicker">'+join(sectors.map((s,j)=>'<option value="'+j+'" '+(u.sectorChoice===j?'selected':'')+'>'+s+'</option>'))+'</select></label></div>'+
  '<div class="careerMap">'+join([['All roles','2006 – today'],['Engineering','2006 – 2012'],['Operations','2012 – 2019'],['Data platforms','2019 – 2025'],['Architecture & AI','2025 – today']].map(([k,d],i)=>btn('period:'+i,'<small>'+d+'</small><b>'+k+'</b>','era',!u.sectorChoice&&u.period===i)))+'</div>'+
  '<div class="periodNote" aria-live="polite">'+(u.sectorChoice?industryNotes[u.sectorChoice]:[industryNotes[0],'From building airline data pipelines to leading testing for a banking client.','Taking responsibility for recovery in retail and repeatable cloud releases in gaming.','From a five-month retail migration to building the team behind a pharmaceutical data platform.','Connecting migration tools, knowledge graphs and architecture governance.'][u.period])+'</div>'+
- '<div class="cvList">'+join(history.map(([date,company,role,headline,body,id],j)=>(u.sectorChoice?relatedRoles[u.sectorChoice].includes(j):[0,j===0?4:j<=2?3:j<=4?2:1].includes(u.period))?'<details data-employer="'+j+'"><summary><span>'+date+'</span><strong>'+company+'<b class="careerWin">'+careerWins[j]+'</b><small>'+role+'</small></strong><i aria-hidden="true"></i></summary><section><h3>'+headline+'</h3><p>'+body+'</p>'+businessInvite(id)+(id?group(go('experience/'+id,'What I delivered →','textlink')+(['pharma','retail-migration','manufacturing'].includes(id)?go('stories/'+id,'The decision I led →','textlink'):'')):'')+'</section></details>':''))+
+ '<div class="cvList">'+join(history.map(([date,company,role,headline,body,id],j)=>(u.sectorChoice?relatedRoles[u.sectorChoice].includes(j):[0,j===0?4:j<=2?3:j<=4?2:1].includes(u.period))?'<details data-employer="'+j+'"><summary><span>'+date+'</span><strong>'+company+'<b class="careerWin">'+careerWins[j]+'</b><small>'+role+'</small></strong><i aria-hidden="true"></i></summary><section><h3>'+headline+'</h3><p>'+body+'</p>'+ (id==='manufacturing'?'':businessInvite(id))+(id?group(go('experience/'+id,'What I delivered →','textlink')+(['pharma','retail-migration','manufacturing'].includes(id)?go('stories/'+id,'The decision I led →','textlink'):'')):'')+'</section></details>':''))+
  (!u.sectorChoice&&[0,1,2].includes(u.period)?'<details data-employer="trainer"><summary><span>2009 – 2016</span><strong>Corporate trainer<b class="careerWin">Trained more than 1,000 professionals.</b><small>Alongside my full-time roles</small></strong><i aria-hidden="true"></i></summary><section><p>I trained 1,000+ corporate employees in Teradata across banking, consulting and retail.</p></section></details>':'')+
  '</div>'+
  group(go('experience/stack','Tools, technology and architecture reviews →','textlink')+go('competencies','See the decisions →','textlink'))
@@ -4649,7 +4740,7 @@ if(engagePages.includes(page())){
  if(page()==='experience'&&!locationSafeStack()){u.work=Math.max(0,work.findIndex(x=>x.id===segment));if(u.work<3)u.story=u.work}
  if(page()==='stories'){u.story=segment==='manufacturing'?1:segment==='retail-migration'?2:0;u.work=u.story}
  if(['experience','stories'].includes(page())&&u.work<3)u.mandate=2-u.work
- document.title='Mohan Kumar Boregowda | Forward Deployed Enterprise Architect · '+(partnerPage()?'Technology & delivery partners':orderLab()?'Innovation Lab · Order simulation':pages[page()])
+ document.title='Mohan Kumar Boregowda | Forward Deployed Enterprise Architect · '+(location.hash==='#stories/manufacturing'?'Manufacturing — One platform for migration and analytics':partnerPage()?'Technology & delivery partners':orderLab()?'Innovation Lab · Order simulation':pages[page()])
  $('footerNote').textContent=page()==='projects'?'Project summaries · Fictional manufacturing data':page()==='lab'?'Interactive design · Fictional data · Local simulation':engageSide()?'Proposed approach · Illustrative examples and career experience are labeled separately':page()==='graph'?'Personal project · Independent experimentation':exploreSide()?'Northstar · Fictional example':'Career results reported by Mohan Kumar Boregowda'
  if(page()==='atlas'&&k>=0&&k!==u.studio){u.studio=Math.max(0,k);u.item=u.studio===0?u.focus:u.studio===11?[0,1,2,2,3,4,5][u.impact]:0} 
  if(page()==='atlas'){u.detail=Number(location.hash.split('/')[3]==='detail');u.compare=0}
@@ -4673,6 +4764,14 @@ else{
 }
 }
 function handle(a){
+if(a.startsWith('partCheck:')){
+ const i=Number(a.split(':')[1]),panel=$('partAnswer')
+ if(panel&&partExamples[i]){
+  document.querySelectorAll('.mfOptions button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.a===a)))
+  panel.innerHTML=partAnswer(i)
+ }
+ return
+}
 if(a==='copyIntro'){copyIntroduction();return}
 if(a.startsWith('timing:')&&['story','lead'].includes(page())){
  const time=a.endsWith(':1')?'17':'13'

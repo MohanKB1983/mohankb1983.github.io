@@ -1097,6 +1097,55 @@ a.bizInvite{display:block;border-left:3px solid var(--cyan);padding:11px 16px;ba
 .compactProfile .part{padding-top:14px}
 .compactProfile .part h1{margin-top:10px}
 }
+.profileSkill h2,.skillsPath h1{font-size:clamp(28px,2.65vw,41px);letter-spacing:-.03em;line-height:1.14;margin:10px 0 14px}
+.profileSkill>.sub,.skillsPath>.sub{max-width:75ch;font-size:17px;margin-bottom:22px}
+.practiceRail{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:18px 0 12px}
+.practiceRail button,.labSwitch a{color:var(--ink);border:1px solid var(--line);border-radius:9px;line-height:1.3;padding:13px 15px;background:#162d41;font-weight:550;text-align:left;font-size:16px}
+.practiceRail small,.toolList summary>span{color:var(--cyan);font-size:13px;font-weight:500;font-variant-numeric:tabular-nums;margin-right:12px}
+.practiceRail button[aria-pressed=true],.practiceRail button:hover,.labSwitch .here,.labSwitch a:hover{background:#20464d;border-color:var(--cyan);color:#c8e5df}
+#practiceResult{border:1px solid var(--line);background:#14293c;border-radius:14px;padding:clamp(17px,2.1vw,30px);display:grid;grid-template-columns:1.35fr 1fr;gap:20px 26px}
+#practiceResult h3{font-size:clamp(21px,1.85vw,28px);line-height:1.2;letter-spacing:-.02em;margin:12px 0}
+#practiceResult p,.toolContent p{color:var(--ink);font-size:16px;line-height:1.55;margin:10px 0}
+#practiceResult .guard{font-size:15px;color:var(--muted);margin:15px 0 0}
+#practiceResult .guard b,.toolContent b{color:var(--cyan);display:block}
+.proofCol{border-left:var(--rule);padding-left:24px}
+.practiceLinks{grid-column:1/-1;align-items:center;justify-content:space-between;border-top:var(--rule);display:flex;gap:10px 24px;flex-wrap:wrap;padding-top:14px}
+.toolList{border-top:var(--rule);margin:24px 0 14px}
+.toolList details{border:0;border-bottom:var(--rule);border-radius:0;margin:0;padding:0;background:none;scroll-margin-top:20px}
+.toolList summary{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) 24px;gap:8px;align-items:center;list-style:none;padding:16px 10px;cursor:pointer;line-height:1.42;color:var(--ink);font-size:16px}
+.toolList summary::-webkit-details-marker{display:none}
+.toolList summary small{color:var(--muted);font-size:14px}
+.toolList summary::after{content:'+';color:var(--cyan);font-size:21px;text-align:center}
+.toolList details[open] summary::after{content:'−'}
+.toolList details[open],.toolList summary:hover{background:#152e42}
+.toolContent{padding:0 14px 20px;max-width:87ch}
+.toolContent p:first-child{margin-top:0}
+.labSwitch{display:flex;gap:6px;padding:22px 0 0;align-items:stretch}
+.labSwitch a{display:flex;align-items:center;justify-content:center;padding:10px 16px;text-align:center}
+.skillsPath{padding:26px 0 38px}
+.skillsPath .lifeSteps{margin:18px 0}
+.skillsPath .skillCase{margin:18px 0}
+.skillsPath .sub{margin:0 0 14px}
+.skillsPath .labContext{display:flex;gap:12px 22px;flex-wrap:wrap;margin-top:14px}
+.labSwitch+.loopLab{padding-top:26px}
+@media(max-width:760px){
+ #practiceResult{grid-template-columns:1fr;gap:15px}
+ .proofCol{padding:15px 0 0;border:0;border-top:var(--rule)}
+ .toolList summary{grid-template-columns:minmax(0,1fr) 18px;gap:2px 7px;padding:13px 5px}
+ .toolList summary small{grid-column:1}
+ .toolList summary::after{grid-column:2};grid-row:1/3}
+ .toolContent{padding:0 10px 14px}
+ .practiceRail button{display:flex;flex-direction:column;font-size:clamp(12px,3.55vw,15px);padding:9px 3px;align-items:center;gap:4px}
+ .practiceRail small{margin:0;font-size:11px}
+ .labSwitch a{flex:1;font-size:14px;padding:10px 7px}
+ .practiceLinks{display:grid;gap:12px}
+}
+@media(max-width:390px){.practiceRail{grid-template-columns:1fr 1fr}.practiceRail button{flex-direction:row;justify-content:flex-start;gap:7px;padding:11px 6px}.practiceRail button:last-child{grid-column:1/-1}}
+@media(min-width:901px) and (max-height:810px){#paper #tabs a{padding-block:7px}}
+@media(prefers-reduced-motion:reduce){.practiceRail button{transition:none}}
+
+.practiceLinks a.primary{font-size:15px;padding:10px 14px;line-height:1.4;white-space:normal}.practiceLinks a{overflow-wrap:anywhere}.practiceLinks{min-width:0}.labSwitch a.here{box-shadow:inset 0 -3px var(--cyan)}
+
 </style></head>
 <body><a href="#content" class="skip">Skip to content</a>
 <header><div class="wrap top"><a href="#overview" class="brand"><i><b>M</b></i><span>Mohan Kumar Boregowda<small>Forward Deployed Enterprise Architect</small></span></a><nav id="mainChoice" aria-label="Portfolio"></nav><a class="textlink headerContact" href="https://www.linkedin.com/in/mohan1983/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></header>
@@ -2421,14 +2470,14 @@ const titles=['Business value','Process & people','Applications','Data & lineage
 const why=['What does a missed cutoff cost?','Where does accountability change hands?','Which system can confirm it?','Can we trace the number back?','Which instruction applies?','How does the enterprise learn?','Where does AI earn its place?','Where does responsibility sit?','Who may do what?','What is known right now?','Who runs fulfillment after handover?','What else changes with it?']
 const ui=()=>({skStep:0,skFact:0,skTrial:0,enlarged:false,sectorChoice:0,period:0,industry:0,module:0,edgeDemo:0,arb:0,delivery:0,metric:0,party:0,onboard:0,timing:0,practice:0,mandate:2,work:0,story:0,terrain:0,labPart:0,labCase:0,labDone:false,extraLayers:0,retrofit:0,fdmode:0,studio:0,item:0,role:'CIO',lens:'Executive',site:-1,edge:-1,phase:0,option:1,sponsor:0,q:0,profile:1,persona:0,trial:0,impact:1,trace:1,env:0,focus:0,scope:0,review:false})
 let u=ui(),timer=0
-const pages={projects:'My Projects',technical:'Technical delivery',ownership:'Strategy to handover',modernize:'Secure modernization',overview:'Introduction',about:'About',skills:'Skills',competencies:'Competencies',education:'Education',ideas:'Engage',assess:'Assessment',delivery:'Build & run',explore:'Explore more',lab:'Innovation Lab',graph:'Personal project',story:'Order decision',plan:'Architecture',record:'Experience',business:'Business case',fdea:'Working with engineers',experience:'Track record',stories:'Decision stories',lead:'Sponsor decision',case:'Simulation',decision:'Case options',atlas:'Executive decisions'}
-const slug=()=>location.hash.slice(1).split('/')[0],page=()=>Object.hasOwn(pages,slug())?slug():'overview'
+const pages={projects:'My Projects',technical:'Technical delivery',ownership:'Strategy to handover',modernize:'Secure modernization',overview:'Introduction',about:'About',skills:'Professional Skills',tools:'Technical Skills',competencies:'Competencies',education:'Education',ideas:'Engage',assess:'Assessment',delivery:'Build & run',explore:'Explore more',lab:'Innovation Lab',graph:'Personal project',story:'Order decision',plan:'Architecture',record:'Experience',business:'Business case',fdea:'Working with engineers',experience:'Track record',stories:'Decision stories',lead:'Sponsor decision',case:'Simulation',decision:'Case options',atlas:'Executive decisions'}
+const slug=()=>location.hash==='#skills/controls'?'lab':location.hash.slice(1).split('/')[0],page=()=>Object.hasOwn(pages,slug())?slug():'overview'
 const n2=n=>String(n).padStart(2,'0'),join=a=>a.join('')
 function btn(a,t,c='',on,disabled=false){return '<button type="button" data-a="'+a+'" class="'+c+'" '+(on===undefined?'':'aria-pressed="'+on+'" ')+(disabled?'disabled':'')+'>'+t+'</button>'}
 const go=(url,t,c='')=>'<a class="'+c+'" '+(['picked','here','chosen'].includes(c)?'aria-current="page" ':'')+'href="#'+url+'">'+t+'</a>'
 const roleName=r=>r==='Business leader'?'CEO':r
 const atlasPath=(i,r=u.role)=>'atlas/'+keys[i]+'/'+roleName(r)
-const jump=(i,t=titles[i]+' ↗')=>go(atlasPath(i),t,'textlink')
+const jump=(i,t=titles[i]+' →')=>go(atlasPath(i),t,'textlink')
 const over=t=>'<div class="over">'+t+'</div>',sub=t=>'<p class="sub">'+t+'</p>'
 const row=(a,b,c='')=>'<div class="row"><span>'+a+'</span><strong class="'+c+'">'+b+'</strong></div>'
 const group=(s,c='')=>'<div class="group '+c+'">'+s+'</div>'
@@ -2483,11 +2532,11 @@ function intro(){
  if(active&&pending(S)&&i>=3&&i<10)n=note('Review required',pending(S),'warn')
  return '<section class="wrap hero"><div class="copy">'+over('FICTIONAL CASE &nbsp; / &nbsp; '+(active?'STEP '+n2(i)+' OF 10':'NORTHSTAR INDUSTRIES'))+'<h1>'+one+'</h1>'+sub(!active?(S.mode?'An AI pilot recommends accepting a rush order. ':'')+'Sales sees yesterday’s stock. The dispatch cutoff is 16:00. Follow one order through the decisions that make a promise possible.':i===6&&S.delay?'Production finished at 11:00. Quality hasn’t signed off. Sales withholds the date and updates the customer.':ev[1])+n+
  (!i?'<div class="selectors"><label>Scenario<select id="path"><option value="1" '+(S.delay?'selected':'')+'>Delayed release</option><option value="0" '+(!S.delay?'selected':'')+'>On time</option></select></label><label>Workflow<select id="mode">'+join(modes.map((m,j)=>'<option value="'+j+'" '+(S.mode===j?'selected':'')+'>'+m+'</option>'))+'</select></label></div>':label(guidance(S))+' '+label(due(),'amber'))+controls()+
- '<div class="jump">'+(go('decision',i===3?'Compare costs ↗':'Case options ↗','textlink')+jump(9,i===10&&working()?'Reconcile incident ↗':'Evidence ↗'))+leg(u.chapter||0,'Business case ↗')+'</div></div>'+campus()+'</section>'+
+ group(go('lab/order','Check the order evidence in Innovation Lab →','textlink'))+'<div class="jump">'+(go('decision',i===3?'Compare costs →':'Case options →','textlink')+jump(9,i===10&&working()?'Reconcile incident →':'Evidence →'))+leg(u.chapter||0,'Business case →')+'</div></div>'+campus()+'</section>'+
  '<div class="wrap"><div class="progress">'+join(stops.slice(1).map((x,j)=>'<span class="'+(j<i-1?'past':j===i-1?'now':'')+'">'+x+'</span>'))+'</div>'+stageInfo()+
  '<details><summary>Order history · '+S.trail.length+' entries</summary>'+historyList()+'</details>'+prior(i===10?0:i===6?3:u.sponsor?1:2)+
  '<section class="sponsors">'+header('Two perspectives','Who owns the outcome?','One order, viewed from either side of a deployment.')+choose('sponsor',['Enterprise leadership','Deployment partner'])+
- (u.sponsor?note('“The recommendation works. Why can’t we deploy it?”','I work with the forward-deployed engineer to isolate what the product must support and what the client must authorize. We leave a repeatable test with both teams.'):note('“Every supplier delivered. Why are we still missing orders?”','I bring Sales, Quality and IT to the same decision. We trace the handoff, test it without the assistant and agree who can keep the business moving.'))+group(go('decision','Compare the investment choices →','textlink')+jump(2,'Explore the 12 architecture topics ↗'))+'</section></div>'
+ (u.sponsor?note('“The recommendation works. Why can’t we deploy it?”','I work with the forward-deployed engineer to isolate what the product must support and what the client must authorize. We leave a repeatable test with both teams.'):note('“Every supplier delivered. Why are we still missing orders?”','I bring Sales, Quality and IT to the same decision. We trace the handoff, test it without the assistant and agree who can keep the business moving.'))+group(go('decision','Compare the investment choices →','textlink')+jump(2,'Explore the 12 architecture topics →'))+'</section></div>'
 }
 function historyList(){return S.trail.length?'<ol class="history">'+join(S.trail.map(([t,x])=>'<li><time>'+t+'</time>'+x+'</li>'))+'</ol>':sub('Start the case to record its decisions.')}
 
@@ -3107,7 +3156,7 @@ function technicalDelivery(){
  join(x.rows.map(([k,t])=>'<div class="tdRow"><h3>'+k+'</h3><p>'+t+'</p></div>'))+
  '<div class="tdRow">'+over('What you keep')+'<p>'+x.result+'</p></div></div>'+
  '<aside>'+engineeringDetail(i)+(i===3?personalAI():'')+'<div class="pastJob">'+over('From my work · '+sector)+'<p>'+past+'</p>'+go(url,caption+' →','textlink')+'</div></aside></section>'+
- group((i<4?go('technical/'+technicalChapters[i+1].key,'Next · '+technicalChapters[i+1].label+' →','primary'):go('ownership','Review the handover →','primary'))+go('skills/controls','See the order and its controls →','textlink')+go('experience/stack','Tools and projects →','textlink'))+'</article>'
+ group((i<4?go('technical/'+technicalChapters[i+1].key,'Next · '+technicalChapters[i+1].label+' →','primary'):go('ownership','Review the handover →','primary'))+go('lab/order','See the order and its controls in the Lab →','textlink')+go('experience/stack','Tools and projects →','textlink'))+'</article>'
 }
 function personalAI(){
  return '<section class="tdPersonal">'+over('Independent work · Local AI')+'<h3>What I built and tested</h3><p>I built my own engine to parse documents and extract information. I deployed, ran and tested local language models and experimented with retrieval from a knowledge graph.</p>'+go('graph','Explore my local graph project →','textlink')+'</section>'
@@ -3120,7 +3169,7 @@ go('story','See the fictional order decision →','textlink')+
 sub('I follow the work across departments, fix the first broken handoff with your engineers and help your team run the service.')+'</div>'+
  over('Illustrative order &nbsp; / &nbsp; Open a step to see my work and what you keep')+
  join(ownershipTrail.map(([label,q,lead,proof,deliver,past,link],i)=>'<details class="ownStep" '+(i===0?'open':'')+'><summary><small>'+n2(i+1)+' &nbsp; '+label+'</small><b>'+q+'</b></summary><div class="ownBody"><div><p>'+lead+'</p><p>'+proof+'</p><p><b>What you keep</b> &nbsp;'+deliver+'</p></div><aside>'+over('From my experience')+'<p>'+past+'</p>'+go(link,'See the work →','textlink')+'</aside></div></details>'))+
- group(go('ideas/'+offers[u.terrain].key,'Explore how I can help →','primary')+go('skills/controls','Follow the security checks →','textlink')+go('record','Career timeline →','textlink'))+'</article>'
+ group(go('ideas/'+offers[u.terrain].key,'Explore how I can help →','primary')+go('lab/order/9','Follow the security checks in the Lab →','textlink')+go('record','Career timeline →','textlink'))+'</article>'
 }
 
 const offers=[
@@ -3191,7 +3240,7 @@ function invitation(){
 const share='mailto:?subject='+encodeURIComponent('An introduction to Mohan Kumar Boregowda')+'&amp;body='+encodeURIComponent(introductionText())
 return '<section class="wrap reach"><div>'+over('Start a conversation')+'<h2>What decision do you need to make?</h2></div><div>'+group(contact()+btn('copyIntro','Copy an introduction','small')+'<a class="textlink" href="'+share+'">Introduce me by email ↗</a>')+'<span id="introStatus" role="status"></span><textarea class="introCopy" id="introText" aria-label="Introduction to share" readonly hidden></textarea></div></section>'
 }
-const profilePages=['overview','about','skills','record','competencies','education']
+const profilePages=['overview','about','skills','tools','record','competencies','education']
 // Industry scenarios illustrate a proposed engagement. Career evidence stays separate.
 const clientCases=[
  {key:'manufacturing',name:'Manufacturing',role:'manufacturing',label:'Build, lease and service',
@@ -3666,7 +3715,7 @@ function loopDemo(){
  '<h1>Data, knowledge and agents <em>in one decision</em></h1>'+
  '<div class="labDoor"><div>'+over('My Projects · Four interactive examples')+'<h2>See the decisions behind the order</h2><p>Check the document, follow the rule and test the promise. Then see what delays cost across three plants.</p></div>'+go('projects','Explore My Projects →','primary')+'</div>'+
  '<h2 class="labWalk">Follow one order from request to approval</h2>'+
- sub('Start after allocation in the earlier-review shift. Remove one piece of evidence and watch the decision change. This exercise runs separately from the five production shifts.')+
+ sub('Start with the 100 kits allocated in Northstar’s earlier-review shift. Remove one piece of evidence and watch the decision change. To test how stock becomes available, open Order simulation above.')+
  '<div class="loopChoices" role="group" aria-label="Change one condition">'+join(labCases.map(([s],i)=>btn('labCase:'+i,s,'chip',i===n)))+'</div>'+
  '<div class="loopVerdict" aria-live="polite"><strong>'+(done?'Sales confirmed the order.':title)+'</strong><p>'+(done?'The simulated application recorded one confirmation. That event returns to the data loop. Dispatch remains a separate fact.':reason)+'</p></div>'+
  '<div class="loopHead">'+over('Select a component to inspect it')+'<span>Quality · Master data · Metadata · Governance</span></div>'+
@@ -3683,16 +3732,16 @@ function loopDemo(){
  row('Metadata & lineage','Record source, owner, classification, time, document revision, table snapshot and mapping version. Trace answers back to evidence.')+
  row('Governance & security','Check duty, purpose, site, record and field permissions. Separate business approval from administration. Monitor refusals, stale data and unusual volume.')+'</details>'+
  '<p class="labDisclaimer">Local simulation using fictional records. No live model, MCP server, database or customer system is connected. Changing the condition starts a fresh trial.</p>'+
- group(go('story','The order decision →','textlink')+btn('labReset','Reset trial','small')+go('graph','My personal graph project →','textlink')+go('atlas/security/CISO/detail','Explore access controls →','textlink')+go('explore','More examples →','textlink'))+'</article>'
+ group(go('lab/order','Try the order simulation →','textlink')+btn('labReset','Reset trial','small')+go('graph','My personal graph project →','textlink')+go('atlas/security/CISO/detail','Explore access controls →','textlink')+go('explore','More examples →','textlink'))+'</article>'
 }
 
 function exploreDirectory(){
- const topicLink=([url,label,title,descr])=>go(url,over(label)+'<h2>'+title+' <span>↗</span></h2><p>'+descr+'</p>')
+ const topicLink=([url,label,title,descr])=>go(url,over(label)+'<h2>'+title+' <span>→</span></h2><p>'+descr+'</p>')
  const topics=[
 ['story','Timing exercise · O-3003','Would you replace the order system?','Trace a single fact from the shop floor to an investment decision. Change the approval time and see what changes.'],
  ['business/all','Architecture walkthrough','How do the systems work together?','Trace an order from plant equipment through applications, data, knowledge, AI and management reporting.'],
  ['atlas/outcomes/CIO','Executive studios','Who owns the decision?','Explore twelve architecture topics through the eyes of a CIO, CFO, CISO and other decision-makers.'],
- ['case','Interactive simulation','Can the team operate without AI?','Step through the order. Test a delay, continue manually and review what has to happen before reconnection.'],
+ ['case','Full architecture simulation','Can the team operate without AI?','Step through the order. Test a delay, continue manually and review what has to happen before reconnection.'],
  ['atlas/security/CISO/detail','Security & observability','Who can release the goods?','Try the permissions of Sales, Planning, Quality and an assistant. Review the event trail and recovery decisions.'],
  ['fdea','Field delivery','Where does the engineer need an architect?','Compare application changes with and without AI. Separate what I build, what I resolve and what the client approves.'],
  ['lead/partners','Technology partners','Who is accountable at rollout?','Follow the software provider, implementation partner and client through procurement, testing and handover.'],
@@ -3710,7 +3759,7 @@ if(engageSide()){
  return over('Engage')+join(items.map(([url,name])=>go(url,'<b>'+name+'</b>',location.hash==='#'+url?'here':'')))
 }
  const list=[
- ['overview','Introduction','How I help'],['about','About me','How I work'],['skills','Skills','How the work flows'],['record','Experience','Find your industry'],['competencies','Competencies','Decisions I lead'],['education','Education','Degrees & learning']
+ ['overview','Introduction','How I help'],['about','About me','How I work'],['skills','Professional Skills','How I work across teams'],['tools','Technical Skills','Tools and experience'],['record','Experience','Find your industry'],['competencies','Competencies','Leadership examples'],['education','Education','Degrees & learning']
  ]
  const active=['experience','stories'].includes(page())?'record':page()==='lead'&&!partnerPage()?'plan':page()
  const navItem=([k,t,d])=>go(k,'<b>'+t+'</b><small>'+d+'</small>',active===k.split('/')[0]?'here':'')
@@ -3861,24 +3910,25 @@ function skillStory(){
  const cycle=lifecycle[k]?'<ol class="lifeSteps">'+join(lifecycle[k].map(step=>'<li>'+step+'</li>'))+'</ol>':''
  const path=join(x.steps.map(([name,copy])=>'<div><b>'+name+'</b><p>'+copy+'</p></div>'))
  const grid=join(skillPolicies[k].map((copy,j)=>'<div><dt>'+(k<3?['What we protect','Who may act','What we watch','Who signs off']:['Security','Role-based access (RBAC)','Observability','Governance'])[j]+'</dt><dd>'+copy+'</dd></div>'))
-return '<article id="skills" class="part skillsPath">'+over('Skills · Fictional order')+
-'<h2>Who can promise all 100 units?</h2>'+go('story','Read the order story →','textlink')+
-'<ol class="lifeSteps" aria-label="The order in four steps"><li>Order</li><li>Check</li><li>Decide</li><li>Ship</li></ol>'+
-'<details data-disclosure="technical-map"><summary>Technical view · Follow the information</summary>'+architectureDiagram()+'</details>'+
-'<div id="controlPath"><div class="skillCase">'+over('Change the evidence to see what Sales can promise')+
+return '<article id="lab-order" class="skillsPath">'+over('Innovation Lab · Order simulation · Practice order O-2002')+
+ '<h1>Can Sales promise all 100 units?</h1>'+
+ sub('Sales has reserved 60 units. The factory has made another 40. Choose what Sales can verify before promising delivery. This practice order is separate from Northstar’s main 100-kit case.')+
+ '<div id="controlPath"><div class="skillCase">'+over('What evidence does Sales have?')+
  '<div class="factButtons" role="group" aria-label="Order evidence">'+join(skillStates.map(([s],j)=>btn('skFact:'+j,s,'',j===f)))+'</div>'+
  '<div class="factResult" aria-live="polite"><div><strong>'+state[1]+'<small> / 100</small></strong><span>Confirmed stock</span></div><div><b>'+state[2]+'</b><p>'+state[3]+'</p></div></div></div>'+
- '<div class="traceLead">'+over('Follow the order · Start with the business')+'<span>Three business chapters, then nine technical ones</span></div>'+
+ '<div class="labContext">'+go('skills/'+practiceAreas[[0,1,2,3,4,4,5,6,4,1,7,8][k]][0],'← Professional Skills','textlink')+go('tools','Technical Skills →','textlink')+'</div>'+
+ '<details data-disclosure="technical-map"><summary>See how the information travels</summary>'+architectureDiagram()+'</details>'+
+ '<div class="traceLead">'+over('Your chapter · '+skillChapters[k].tab)+'<span>Choose a chapter to see who acts and what they check.</span></div>'+
  '<div class="skillNav plainNav" role="group" aria-label="Trace the decision">'+stage+'</div>'+'<details class="techChapters" data-disclosure="tech-chapters"'+(k>2?' data-keep':'')+'><summary>For technical readers · 9 more chapters</summary><div class="skillNav" role="group" aria-label="Technical chapters">'+techStage+'</div></details>'+
  '<section class="skillBody"><div aria-live="polite"><div class="proofNow">'+over(n2(k+1)+' / '+subject+' · Illustrative design')+'</div><h3>'+x.title+'</h3><p class="bridgeCopy">'+skillBridge[k]+'</p>'+cycle+'<div class="skillChain">'+path+'</div>'+
  '<div class="orderCall"><strong>'+state[4]+'</strong><span>'+caseNotes[k][f]+'</span></div></div>'+
  '<dl class="policyGrid">'+grid+'</dl>'+
- '<div class="reviewPaths"><small>Explore more · Try this order in a separate simulation. Changing the evidence above leaves the simulation unchanged.</small>'+go(atlasPath(8,'CISO')+'/detail','Test who can act →','textlink')+go(atlasPath(9,'CISO')+'/detail','Rehearse recovery →','textlink')+'</div>'+
+ '<div class="reviewPaths"><small>Use the same order in a separate exercise. Each starts with its own evidence.</small>'+go('case','Full architecture simulation →','textlink')+go(atlasPath(8,'CISO')+'/detail','Test who can act →','textlink')+go(atlasPath(9,'CISO')+'/detail','Rehearse recovery →','textlink')+'</div>'+
  '<details data-disclosure="control-example"><summary>What could go wrong? · 10 situations<span aria-hidden="true"></span></summary>'+controlExample()+'</details>'+
  '<details data-disclosure="skills-'+k+'"><summary>For technical readers · '+subject+'<span aria-hidden="true"></span></summary><p>'+x.tech+'</p><h4>'+question+'</h4><p>'+rationale+'</p>'+go(link,caption+' →','textlink')+designReferences(k)+'</details>'+
  '<div class="skillProof"><section>'+over('From my work &nbsp; / &nbsp; '+industry)+'<p>'+example+'</p>'+go(url,'Read the engagement →','textlink')+'</section>'+
- (k===11?go('story','Try the order story →','primary'):btn('skNext:'+(k+1),'Next · '+skillChapters[k+1].tab+' →','skillNext'))+'</div></section></div>'+
- '<div class="skillEnd">'+go('experience/stack','Tools I’ve used and evaluated →','textlink')+go('lab','Try the data and knowledge loops →','textlink')+go('fdea','How I work with engineers →','textlink')+'</div></article>'
+ (k===11?go('lab','Try the AI exercise on Northstar →','primary'):btn('skNext:'+(k+1),'Next · '+skillChapters[k+1].tab+' →','skillNext'))+'</div></section></div>'+
+ '<div class="skillEnd">'+go('tools','Technical Skills →','textlink')+go('lab','Try the data and knowledge loops →','textlink')+go('fdea','How I work with engineers →','textlink')+'</div></article>'
 }
 function aboutProfile(){
  const fold=(id,title,content)=>'<details data-disclosure="about-'+id+'"><summary>'+title+'</summary>'+content+'</details>'
@@ -3910,7 +3960,7 @@ go('story','Try the fictional order decision →','textlink'))+'</div>'+
  story('From records to decisions','I connect structured records and unstructured documents in a knowledge graph. Agents use approved tools through a governed Model Context Protocol (MCP) layer. The business application retains authority over the action. Its outcome becomes evidence for the next decision.')+
  story('Engineering and automation','I automate recurring work such as source mapping, quality checks, refreshes, deployments, backups and workload management. I review usage and cost with owners to find resources we can resize or retire.')+
  story('How I use technology','I’ve used delivery tools alongside platform teams and evaluated technology for fit, support and cost. My technical profile distinguishes that work from my personal experiments.','experience/stack')+
- go('experience/stack','Explore my technology background →','textlink'))+
+ go('tools','Explore my technical skills →','textlink'))+
  fold('teaching','How I learn a new skill and pass it on',
  story('Start with a real question','I study the unfamiliar parts, build a small working example and ask a specialist to challenge my assumptions. In Northstar, I use two plants with the same procedure number to show why the newest document can still be the wrong one.')+
  story('Teaching across teams and regions','As a freelance corporate trainer I taught Teradata to more than 1,000 people. Working with teams in technology services and banking taught me to explain the same platform to people with very different responsibilities.')+
@@ -3918,13 +3968,93 @@ go('story','Try the fictional order decision →','textlink'))+'</div>'+
  go('graph','See my personal knowledge graph project →','textlink'))+'</div>'+
  group(go('story','Follow one decision →','textlink')+go('record','Explore my career →','textlink')+go('competencies','Decisions I’ve led →','textlink'))+'</article>'
 }
+// Key, short label, buyer question, approach, career evidence, reference, control, tool index, lab chapter.
+const practiceAreas=[
+ ['enterprise','Enterprise','Which investments belong together?','I map competing proposals to the business capabilities they change. I bring overlaps, costs and dependencies to the people who decide what to fund.','In manufacturing I established the Architecture Review Board and its decision records.','Manufacturing','stories/manufacturing','Record who approved each exception, when it expires and who will review it.',0,0],
+ ['business','Business','Who owns a decision that crosses departments?','I bring business owners together to agree on priorities, decision rights and how their teams will get support.','In pharmaceuticals I started the platform alone, hired an eight-person team and led the analytics steering committee.','Pharmaceuticals','stories/pharma','Give each shared definition a business owner and a route for resolving disagreements.',4,1],
+ ['process','Process','Which steps are worth automating?','I follow the work with the people doing it. We find repeated checks and delays, then decide which exceptions still need a person.','I worked with Infrastructure, Security and DevOps to automate mapping, quality checks and reconciliation during a migration.','Manufacturing','stories/manufacturing','Compare the source and result, log exceptions and give a named reviewer the final decision.',9,2],
+ ['applications','Applications','Can we change one system without disrupting the rest?','I trace the applications, interfaces and reports that depend on each other. We agree how to test the change, switch over and retire the old connection.','I led a five-month retail migration with 25+ engineers and built integrations linking the new warehouse to reporting.','Retail migration','stories/retail-migration','Check permissions at both ends and rehearse a return to the last working version.',1,3],
+ ['data','Data','Can teams rely on the same customer record?','I follow a record from the source through quality checks, shared definitions and reporting. We agree who can correct it and how that correction reaches each consumer.','I designed the Customer Master data product and led user acceptance for pharmaceutical reporting.','Pharmaceuticals','experience/pharma','Classify sensitive fields, limit access by role and trace changes back to the source.',3,4],
+ ['knowledge','Knowledge','Which evidence applies to this decision?','I connect business terms, documents and records so a reviewer can trace an answer to the right source and version.','In manufacturing I modeled an ontology and built a knowledge graph from structured and unstructured migration sources.','Manufacturing','experience/manufacturing','Check the source, version and access rights before showing evidence.',6,6],
+ ['ai','AI','When does an assistant earn its cost?','I compare a simpler process, better search and an assistant on the same task. I include time spent correcting and reviewing the answers.','I built migration agents with controlled access to mapping, quality and reconciliation tools.','Manufacturing','stories/manufacturing','Limit tool permissions, log decisions and keep a manual path available.',7,7],
+ ['infrastructure','Infrastructure','Can we release a change and recover safely?','I work with platform teams to plan capacity, access, cost and support before a release. We test the deployment and the rollback together.','I led an AWS and Snowflake migration in gaming and automated releases with the team.','Gaming','experience/gaming','Separate deployment permissions from approvals and verify monitoring after rollout.',8,10],
+ ['operations','Operations','Can the team run the service without me?','I put support ownership, training, runbooks and recovery rehearsals into delivery. The receiving team demonstrates the handover.','In retail I built a Teradata recovery framework. The team reduced reporting system recovery time from 24 hours to four.','Retail recovery','experience/retail-recovery','Track recovery time and verify restored data before reopening the service.',9,11]
+]
+const toolAreas=[
+ ['architecture','Enterprise architecture','Capability maps · Investment roadmaps · Architecture reviews',[
+ ['Led','In manufacturing I established the Architecture Review Board and recorded design decisions. In pharmaceuticals I led reviews with the enterprise technology architect.'],
+ ['My approach','Compare cost, risk, ownership and the impact on existing applications before recommending an investment.']], 'stories/enterprise','See the investment decision'],
+ ['integration','Applications and integration','SAP · Salesforce · Workday · APIs · Plant systems',[
+ ['Designed','I connected business and plant data across SAP, customer, laboratory, quality and manufacturing systems.'],
+ ['Hands-on','I built Talend integrations and connected MicroStrategy reporting in retail.']], 'experience/pharma','See the pharmaceutical platform'],
+ ['databases','Databases and analytics','Teradata · Netezza · Snowflake · Tableau · MicroStrategy',[
+ ['Led','I led the design of a retail warehouse migration from Netezza to Snowflake on AWS.'],
+ ['Hands-on','I built a Teradata recovery framework, delivered Tableau dashboards and connected reporting to a new warehouse.']], 'stories/retail-migration','Read the migration decision'],
+ ['engineering','Data engineering and lakehouse','Azure · Medallion · Talend · Source-to-target mapping',[
+ ['Designed','I designed data pipelines for continuous process validation and customer master data. The layers preserve source records, reconcile differences and publish shared data products.'],
+ ['Led','In pharmaceuticals we moved from separate data marts to a shared hub and later an Azure lakehouse.']], 'stories/pharma','See who owned the shared data'],
+ ['quality','Data quality and governance','Master data · Catalogs · Lineage · Privacy',[
+ ['Hands-on','I designed the Customer Master data product for operational and reporting uses.'],
+ ['Led','I established routines for data ownership, access reviews and issue handling.']], 'experience/pharma','See the ownership decision'],
+ ['security','Security and access','Classification · Role-based access (RBAC) · Audit · Zero Trust',[
+ ['Led','I set up security, governance and privacy routines for a pharmaceutical data platform.'],
+ ['My approach','Check identity and permissions from application to data, limit each action, and record who approved it.']], 'modernize/manufacturing','Explore a secure modernization example'],
+ ['graph','Knowledge graphs and semantics','Ontology · Microsoft Fabric IQ · Neptune · Neo4j · Fluree',[
+ ['Built','I modeled migration knowledge and linked structured records with documents in a knowledge graph.'],
+ ['Evaluated','I evaluated Microsoft Fabric graph capabilities.'],
+ ['Personal study','I study Amazon Neptune, Neo4j and Fluree and experiment with graph-based retrieval.']], 'graph','Explore my personal graph example'],
+ ['ai','AI, language models and agents','MCP · Azure AI Foundry · Local models · GraphRAG',[
+ ['Built','I built agents for migration work with controlled tool access through the Model Context Protocol (MCP).'],
+ ['Evaluated','I evaluated Azure AI Foundry for enterprise use.'],
+ ['Personal project','I built a document extraction engine and experimented with local language models and graph-based retrieval.']], 'stories/manufacturing','Read about the manufacturing work'],
+ ['cloud','Cloud and DevOps','AWS · Azure · Terraform · Docker · Kubernetes · Helm',[
+ ['Used with platform teams','I used Terraform, Git, Azure DevOps, Jenkins, Docker, Kubernetes and Helm alongside platform engineers.'],
+ ['Led','I led cloud migration and automated deployment work in gaming.']], 'experience/gaming','See the cloud migration'],
+ ['operations','Automation and operations','CI/CD · Monitoring · Reconciliation · Disaster recovery',[
+ ['Built','I automated deployments in gaming and built a Teradata recovery framework in retail.'],
+ ['My approach','Monitor freshness and failed jobs, assign incident ownership and rehearse recovery with the support team.']], 'experience/retail-recovery','See the recovery work']
+]
+function practiceBody(i){
+ const [key,label,q,work,proof,industry,url,control,tool,chapter]=practiceAreas[i]
+ const tech=toolAreas[tool]
+ return '<div class="practiceQuestion">'+over(n2(i+1)+' / '+label)+'<h3>'+q+'</h3><p>'+work+'</p><p class="guard"><b>How I keep control</b> '+control+'</p></div><div class="proofCol">'+over('From my work · '+industry)+'<p>'+proof+'</p>'+go(url,'See this work in detail →','textlink')+'</div><div class="practiceLinks">'+go('tools/'+tech[0],'Technical Skills · '+tech[1]+' →','textlink')+go('lab/order/'+chapter,'Order simulation · '+skillChapters[chapter].tab+' →','primary')+'</div>'
+}
+function professionalSkills(){
+ const i=u.practiceIdx||0
+ return '<article id="skills" class="part profileSkill">'+over('Professional Skills')+'<h2>What I do from strategy to operations</h2>'+sub('Choose a part of the work to see the decision I help you make, the controls I put in place and a real example.')+
+ '<div class="practiceRail" role="group" aria-label="Areas of work">'+join(practiceAreas.map((x,j)=>btn('practiceArea:'+j,'<small>'+n2(j+1)+'</small>'+x[1],'',i===j)))+'</div>'+
+ '<section id="practiceResult" aria-live="polite">'+practiceBody(i)+'</section></article>'
+}
+function technicalSkills(){
+ return '<article id="tools" class="part profileSkill">'+over('Technical Skills')+'<h2>Tools I’ve used, evaluated and studied</h2>'+sub('Open an area to see what I built, led, used with a team, evaluated or studied independently.')+
+ '<div class="toolList">'+join(toolAreas.map(([key,name,stack,items,url,action],i)=>
+ '<details id="tool-'+key+'" data-disclosure="tool-'+key+'"><summary><b>'+name+'</b><small>'+stack+'</small></summary><div class="toolContent">'+join(items.map(([what,example])=>'<p><b>'+what+'</b> '+example+'</p>'))+go(url,action+' →','textlink')+'</div></details>'))+'</div>'+
+ group(go('experience/stack','See technology by industry →','textlink')+go('skills','Professional Skills →','textlink')+go('lab','Explore the Innovation Lab →','textlink'))+'</article>'
+}
+function profileAddress(id){
+ const tool=document.querySelector('.toolList details[open]')
+ if(id==='tools'&&tool)return 'tools/'+tool.id.slice(5)
+ if(id==='skills'&&u.practiceIdx!==undefined)return 'skills/'+practiceAreas[u.practiceIdx][0]
+ return id
+}
+function saveProfile(id){
+ const address=profileAddress(id)
+ if(location.hash!=='#'+address)history.replaceState(null,'','#'+address)
+ document.title='Mohan Kumar Boregowda | Forward Deployed Enterprise Architect · '+pages[id]
+}
+const orderLab=()=>location.hash.split('/')[1]==='order'||location.hash==='#skills/controls'
+function labView(){
+ const order=orderLab()
+ return '<nav class="labSwitch" aria-label="Innovation Lab examples">'+go('lab','Data, knowledge &amp; AI',order?'':'here')+go('lab/order','Order simulation',order?'here':'')+'</nav>'+(order?skillStory():loopDemo())
+}
+
 function profileView(){
  const compact=typeof window.matchMedia==='function'&&window.matchMedia('(max-width: 720px)').matches
  const all=['<article class="part" id="overview">'+overview()+'</article>',
  aboutProfile(),
- skillStory(),
+ professionalSkills(),technicalSkills(),
  '<article id="record" class="part">'+careerCV()+'</article>',
- '<article class="part" id="competencies">'+over('Competencies')+'<h2>Decisions I lead</h2>'+
+ '<article class="part" id="competencies">'+over('Competencies')+'<h2>Leadership decisions from my career</h2>'+
  '<div class="paths">'+join([['stories/enterprise','Define ownership across departments','Which decisions should teams share, and which should stay local?'],['stories/pharma','Build a platform team','Who will own each data product, support it and measure adoption?'],['stories/retail-migration','Lead a migration','What evidence should the business require before switching systems?'],['stories/manufacturing','Govern automation','Which migration checks can a tool perform, and who accepts the result?'],['experience/retail-recovery','Own recovery','How quickly can a team bring business reporting back after an interruption?']].map(([r,k,v])=>go(r,'<b>'+k+' →</b><span>'+v+'</span>')))+'</div></article>',
  '<article class="part" id="education">'+over('Education')+'<h2>Education and professional learning</h2>'+
  row('2010–2012','MS, Computer Science · Manipal Institute of Technology')+row('2000–2003','Bachelor of Science · Mysore University')+row('Professional learning','Microsoft Certified: Azure Fundamentals, AWS Cloud Practitioner Essentials and Data Engineering with Google Cloud Specialization')+group(go('ideas','See how I engage →','primary'))+'</article>']
@@ -4115,7 +4245,7 @@ return '<div class="wrap arrival"><div class="arrivalMain founder"><section clas
 '<p class="meaning">Enterprise architecture · Data and AI platforms</p><h1>I help you decide what to build. <em>Then I build it with your team.</em></h1>'+
 sub('In pharmaceuticals, I started the enterprise data platform on my own. I hired the eight-person team and set up how we supported the business.')+
 '<div class="proofline">'+join([['Days → hours','Pharma · Team result','Reporting turnaround','pharma'],['500+','Pharma · Wider program','People with analytics access','pharma'],['24 to 4 hours','Retail · Team result','Reporting system recovery','retail-recovery']].map(([v,n,k,r])=>go('experience/'+r,'<strong>'+v+'</strong><small>'+k+'</small><span>'+n+'</span>')))+'</div>'+
-'<div class="profileActions">'+go('experience/pharma','See the platform I built →','primary')+go('ideas','Work with me →','textlink')+go('ideas/ai','Where would AI pay off? →','textlink')+contact().replace('class="primary"','class="textlink"')+'</div></section>'+valuePrompt()+
+'<div class="profileActions">'+go('experience/pharma','See the platform I built →','primary')+go('ideas','Build or modernize with me →','textlink')+go('ideas/ai','Where would AI pay off? →','textlink')+contact().replace('class="primary"','class="textlink"')+'</div></section>'+valuePrompt()+
 '<section class="caseBridge"><div>'+over('Northstar · Fictional manufacturing case')+'<h2>63 late orders. Where would you start?</h2><p>Across 346 orders in 12 weeks, late shipments cost three plants $60,180. Follow one $780 delay and decide whether to change the schedule, fix a message or buy software.</p></div><a class="primary" href="enterprise.html">Try the decision →</a></section></div>'+managerQuote()+'</div>'
 }
 function orderStory(){
@@ -4332,7 +4462,7 @@ function business(i=businessStep()){
  fieldExperience(i)+((i===0||i===6)?transferCase():'')+'</div>'
 }
 function techStory(){
- return '<div class="wrap business tech">'+go('skills','← Back to Skills','textlink')+over('Track record / Tools and technology')+'<h1>What I built, <em>and where I used it.</em></h1>'+
+ return '<div class="wrap business tech">'+go('tools','← Technical Skills','textlink')+over('Track record / Tools and technology')+'<h1>What I built, <em>and where I used it.</em></h1>'+
  '<section class="bizSplit">'+bizNote('Pharmaceuticals · Integration and data products','SAP, Salesforce, Workday, LIMS, QMS, MES and SCADA. APIs and microservices connected enterprise and plant systems. I designed Medallion pipelines for continuous process validation and customer master data.')+
  bizNote('Manufacturing · Knowledge and governance','I built a knowledge graph and agents with controlled MCP tool access for enterprise migration. I established the Architecture Review Board and reported to executive leadership. I also evaluated cloud and AI platforms.')+
  bizNote('Retail · Cloud migration','I led migration architecture from Netezza to Snowflake on AWS, built Talend integrations and connected MicroStrategy reporting. I presented to the Architecture Review Board.')+
@@ -4450,12 +4580,11 @@ function paint(){
  const openChapters=[...document.querySelectorAll('details[data-chapter][open]')].map(e=>e.dataset.chapter)
  const expanded=[...document.querySelectorAll('article details[open]')].map(d=>d.dataset.disclosure||d.dataset.employer||d.closest('article').id)
  document.body.classList.toggle('brief',briefPage())
- $('content').innerHTML=(briefPage()?profileView():isProjects?projectGallery():isLab?loopDemo():page()==='technical'?technicalDelivery():page()==='ownership'?ownershipView():page()==='modernize'?modernizationView():engaged?engagement(engagePages.indexOf(page())):deeper?extraPage():page()==='stories'?stories():experience())
- + (briefPage()?group(go('experience/stack','Technical skills by industry →','textlink')):
- isProjects?'<section class="wrap flowMore"><h2>What powers the example?</h2><p>The local pipeline turns plant records into reports and a knowledge graph. The public simulation compares five prepared outcomes.</p>'+go('experience/stack','My technical experience by industry →','textlink')+'</section>':'')+invitation()
+ $('content').innerHTML=(briefPage()?profileView():isProjects?projectGallery():isLab?labView():page()==='technical'?technicalDelivery():page()==='ownership'?ownershipView():page()==='modernize'?modernizationView():engaged?engagement(engagePages.indexOf(page())):deeper?extraPage():page()==='stories'?stories():experience())
+ + (isProjects?'<section class="wrap flowMore"><h2>What powers the example?</h2><p>The local pipeline turns plant records into reports and a knowledge graph. The public simulation compares five prepared outcomes.</p>'+group(go('stories/pharma','How I built the pharmaceutical platform team →','textlink')+go('tools','My technical skills →','textlink'))+'</section>':'')+invitation()
  if(slug()&&slug()!=='content'&&!Object.hasOwn(pages,slug()))$('content').insertAdjacentHTML('afterbegin','<div class="entryRoutes" role="status">That page could not be found. '+go('overview','Return to the introduction →','textlink')+'</div>')
 
- if(briefPage())document.querySelectorAll('article details').forEach(d=>d.open=d.hasAttribute('data-keep')||expanded.includes(d.dataset.disclosure||d.dataset.employer||d.closest('article').id))
+ if(briefPage()||orderLab())document.querySelectorAll('article details').forEach(d=>d.open=d.hasAttribute('data-keep')||expanded.includes(d.dataset.disclosure||d.dataset.employer||d.closest('article').id))
   for(const section of document.querySelectorAll('details[data-engage]'))section.open=openSections.includes(section.dataset.engage)
  for(const el of document.querySelectorAll('details[data-chapter]'))el.open=openChapters.includes(el.dataset.chapter)
  const mobile=document.querySelector('.tocBtn')
@@ -4494,6 +4623,16 @@ if(page()==='overview'&&segment==='question'){
  const idx=Number(location.hash.split('/')[2])
  if(Number.isInteger(idx)&&execChoices[idx])u.loss=idx
 }
+if(page()==='skills'&&segment) {
+ const item=practiceAreas.findIndex(x=>x[0]===segment)
+ if(item>=0)u.practiceIdx=item
+}
+if(page()==='lab'&&orderLab()){
+ const dest=Number(location.hash.split('/')[2])
+ u.skStep=location.hash==='#skills/controls'?9:Number.isInteger(dest)&&skillChapters[dest]?dest:0
+ u.skTrial=[0,1,5,2,9,5,3,3,4,4,7,8][u.skStep]
+ const fact=Number(location.hash.split('/')[3]);u.skFact=Number.isInteger(fact)&&skillStates[fact]?fact:0
+}
 if(page()==='ideas')u.remit=undefined
  if(page()==='atlas'){
   const r=Object.keys(outlook).find(key=>roleName(key)===location.hash.split('/')[2])
@@ -4510,7 +4649,7 @@ if(engagePages.includes(page())){
  if(page()==='experience'&&!locationSafeStack()){u.work=Math.max(0,work.findIndex(x=>x.id===segment));if(u.work<3)u.story=u.work}
  if(page()==='stories'){u.story=segment==='manufacturing'?1:segment==='retail-migration'?2:0;u.work=u.story}
  if(['experience','stories'].includes(page())&&u.work<3)u.mandate=2-u.work
- document.title='Mohan Kumar Boregowda | Forward Deployed Enterprise Architect · '+(partnerPage()?'Technology & delivery partners':pages[page()])
+ document.title='Mohan Kumar Boregowda | Forward Deployed Enterprise Architect · '+(partnerPage()?'Technology & delivery partners':orderLab()?'Innovation Lab · Order simulation':pages[page()])
  $('footerNote').textContent=page()==='projects'?'Project summaries · Fictional manufacturing data':page()==='lab'?'Interactive design · Fictional data · Local simulation':engageSide()?'Proposed approach · Illustrative examples and career experience are labeled separately':page()==='graph'?'Personal project · Independent experimentation':exploreSide()?'Northstar · Fictional example':'Career results reported by Mohan Kumar Boregowda'
  if(page()==='atlas'&&k>=0&&k!==u.studio){u.studio=Math.max(0,k);u.item=u.studio===0?u.focus:u.studio===11?[0,1,2,2,3,4,5][u.impact]:0} 
  if(page()==='atlas'){u.detail=Number(location.hash.split('/')[3]==='detail');u.compare=0}
@@ -4523,7 +4662,11 @@ else{
   const picker=document.querySelector('#valuePicker [aria-pressed=true]')
   picker.closest('.valuePrompt').scrollIntoView({block:'start'})
   picker.focus({preventScroll:true})
- }else if(page()==='skills'&&segment==='controls')$('controlPath').scrollIntoView()
+ }else if(page()==='tools'&&toolAreas.some(x=>x[0]===segment)){
+ document.querySelectorAll('.toolList details[open]').forEach(d=>d.open=false)
+ const target=$('tool-'+segment)
+ if(target){target.open=true;target.querySelector('summary').focus({preventScroll:true});target.scrollIntoView({block:'start'})}
+ }
  else if(!document.querySelector('.compactProfile')&&briefPage()&&!['overview','ideas'].includes(page()))$(page()).scrollIntoView()
  trackSection()
  openProjectReview()
@@ -4536,6 +4679,15 @@ if(a.startsWith('timing:')&&['story','lead'].includes(page())){
  history.replaceState(null,'','#'+page()+'/'+time)
 }
  const [key,v]=a.split(':'),n=Number(v)
+if(key==='practiceArea'&&practiceAreas[n]){
+ u.practiceIdx=n
+ saveProfile('skills')
+ const result=$('practiceResult')
+ document.querySelectorAll('.practiceRail button').forEach((b,i)=>b.setAttribute('aria-pressed',String(n===i)))
+ result.innerHTML=practiceBody(n)
+ if(result.getBoundingClientRect().top>innerHeight*.65)result.scrollIntoView({block:'center'})
+ return
+}
 if(key==='loss'&&execChoices[n]){
  u.loss=n
  document.querySelectorAll('#valuePicker button').forEach((el,i)=>el.setAttribute('aria-pressed',String(i===n)))
@@ -4594,6 +4746,7 @@ if(page()==='lab'&&['labCase','labPart','labNext','labConfirm','labReset'].inclu
  const priorMap=document.querySelector('.mapCanvas')?.scrollLeft||0
   if(key==='skFact')u.skFact=n
   else{u.skStep=n;u.skTrial=[0,1,5,2,9,5,3,3,4,4,7,8][n]}
+  history.replaceState(null,'','#lab/order/'+u.skStep+'/'+u.skFact)
   paint()
   if(u.enlarged)document.querySelector('.mapCanvas').scrollLeft=priorMap
  if(key==='skNext'||(key==='skStep'&&document.querySelector('.skillBody').getBoundingClientRect().top>innerHeight*.65)){
@@ -4660,9 +4813,32 @@ if(page()==='lab'&&['labCase','labPart','labNext','labConfirm','labReset'].inclu
  }
  if(key==='phase'&&document.querySelector('.handover'))document.querySelector('.handover').scrollIntoView({block:'nearest'})
 }
-if(typeof window!=='undefined')window.addEventListener('scroll',trackSection,{passive:true});
+if(typeof window!=='undefined')window.addEventListener('scroll',()=>{
+ trackSection()
+ clearTimeout(window.profileScrollDelay)
+ if(!briefPage()||document.querySelector('.compactProfile'))return
+ window.profileScrollDelay=setTimeout(()=>{
+  if(!briefPage()||document.querySelector('.compactProfile'))return
+  const current=document.querySelector('#tabs a.here')?.hash?.slice(1)
+  if(profilePages.includes(current)&&current!==page()&&(current==='skills'||current==='tools'||page()==='skills'||page()==='tools'))saveProfile(current)
+ },180)
+},{passive:true});
 document.addEventListener('click',e=>{
  const target=e.target.closest('[data-a]');if(target&&!target.disabled)handle(target.dataset.a)
+ const toolHeader=e.target.closest('.toolList summary')
+ if(toolHeader){
+  e.preventDefault()
+  const selected=toolHeader.parentElement
+  const opening=!selected.open
+  const before=toolHeader.getBoundingClientRect().top
+  document.querySelectorAll('.toolList details[open]').forEach(d=>d.open=false)
+  selected.open=opening
+  saveProfile('tools')
+  const after=toolHeader.getBoundingClientRect().top
+  if(after<0||after>innerHeight*.55||Math.abs(before-after)>50)selected.scrollIntoView({block:'center'})
+  toolHeader.focus({preventScroll:true})
+  return
+ }
  const disclosure=e.target.closest('.reviewAsk > summary')
  if(disclosure){
   const group=disclosure.parentElement
